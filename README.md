@@ -1,10 +1,10 @@
-# OneLaser store mockup (Fender-style)
+# OneLaser store mockup (US Conversion Rate Optimized)
 
 Design mockup of the new OneLaser Shopify storefront: home, 9 machine pages, finder, support, engineer panel,
 cart, compare, financing, search, collections, 31 accessory/material pages, policy pages, thank-you page.
 Every page has a phone (390 px) twin named `M-<Page>.dc.html`.
 
-Source of truth for copy and prices: https://www.1laser.com (placeholders in [brackets] are facts still to confirm).
+Source of truth for copy and prices: https://www.1laser.com (placeholders in [brackets] are facts & numbers still to confirm).
 
 ## Layout
 - `mockup/`      the pages (`*.dc.html`) and `canvas.json` (board positions). Open them in a Claude Design canvas.
