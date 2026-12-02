@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__ product page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111}a:hover{color:#c9290b}
+body:has(.buybar) .ft{padding-bottom:84px}.ft a:hover{color:#ffffff!important;text-decoration:underline!important}.ft a.ft-soc:hover{border-color:#ffffff!important;text-decoration:none!important}
+.mm{display:none;position:absolute;left:0;right:0;top:100%;z-index:50}.mm-wrap:hover .mm,.mm-wrap:focus-within .mm,.mm.mm-open{display:block}.mm-wrap:hover .mm-chev,.mm-wrap:focus-within .mm-chev{transform:rotate(180deg)}.mm a.mm-tile:hover,.mm a.mm-row:hover{background:#f5f5f7}.mm a.mm-item:hover span:first-child{text-decoration:underline}.mx .pv{position:absolute;top:0;right:0;width:350px;opacity:0;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease;pointer-events:none}.mx a.mx-l:hover,.mx a.mx-l:focus-visible{color:#c9290b!important}.mx a.mx-l:hover+.pv,.mx a.mx-l:focus-visible+.pv{opacity:1;transform:none}
+.m-only{display:none}@media (max-width: 760px){body{overflow-x:hidden}body *{max-width:100%;box-sizing:border-box}.d-only{display:none!important}.m-only{display:flex!important}nav[aria-label="Main"]{display:none!important}h1{font-size:clamp(30px,9vw,40px)!important;line-height:1.04!important}h2{font-size:clamp(19px,5.6vw,24px)!important}[style*="grid-template-columns"]:not([style*="repeat(auto-fit"]){grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns"][style*="repeat(4, minmax(0, 1fr))"],[style*="grid-template-columns: repeat(4, 1fr)"],.m2[style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mkeep[style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}.mcmp[style*="grid-template-columns"]{grid-template-columns:72px repeat(3,minmax(0,1fr))!important;gap:0 8px!important;font-size:12px}.mcmp *{font-size:12px!important}.m-span{grid-column:1/-1!important}[style*="grid-template-columns"]{gap:14px!important}[style*="display: flex"]{flex-wrap:wrap}[style*="display: flex"][style*="flex-direction: column"]{flex-wrap:nowrap}[style*="flex: 1 1 58%"],[style*="flex: 1 1 42%"]{flex-basis:100%!important}main[style*="padding: 40px 56px"],aside[style*="padding: 40px 56px"]{padding:24px 20px!important}aside[style*="position: sticky"],div[style*="position: sticky"]{position:static!important}table{display:block;overflow-x:auto}[style*="padding-top: 88px"],[style*="padding-top: 80px"],[style*="padding-top: 72px"],[style*="padding-top: 64px"],[style*="padding-top: 56px"]{padding-top:36px!important}[style*="padding-bottom: 96px"],[style*="padding-bottom: 80px"],[style*="padding-bottom: 72px"],[style*="padding-bottom: 64px"],[style*="padding-bottom: 56px"]{padding-bottom:36px!important}[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}[style*="padding: 56px"],[style*="padding: 40px;"]{padding:24px!important}[style*="font-size: 52px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:32px!important}.has-bar{padding-bottom:88px}}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #111111; background: #ffffff; width: 100%">
+
+  <div style="background: #111111; color: #ffffff; padding: 10px 20px; display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px">
+    <span style="font-weight: 600">Black Friday: save up to $3,000 on OneLaser machines. Ends Nov 30.</span>
+    <a href="Main.dc.html" style="color: #ffffff; text-decoration: underline; font-weight: 600">Shop the sale</a>
+  </div>
+
+  <header style="border-bottom: 1px solid #e6e6ea; background: #ffffff; position: relative; z-index: 40">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); min-height: 72px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+      <a href="Main.dc.html" aria-label="OneLaser home" style="display: flex; align-items: center"><img src="/_blob/d23fee44bd17d5c7ce5f2bea09344bbd" alt="OneLaser" style="height: 22px; width: auto"></a>
+      <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 15px; font-weight: 600; flex: 1 1 auto; align-self: stretch; align-items: center">
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="Main.dc.html#machines" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Machines<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 40px) 20px">
+              <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+                <a class="mm-tile" href="Product-XRF.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/5be666997ed26b6bbe5fc6cf30966de3" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">XRF Series</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Desktop RF · air-cooled</span>
+                  <span style="font-size: 14px; font-weight: 600">From $4,499</span>
+                </a>
+                <a class="mm-tile" href="Product-Cobra10.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/86625a2389f55d71d48eaf2de4be5769" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">Cobra Series</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Big-bed CO₂ cutting on a budget</span>
+                  <span style="font-size: 14px; font-weight: 600">From $3,999</span>
+                </a>
+                <a class="mm-tile" href="Product-Hydra9.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/0b2a76c9d5cdb1442b31e2bd54d82503" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">Hydra Gen2</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Production · fast cut and engrave</span>
+                  <span style="font-size: 14px; font-weight: 600">From $7,999</span>
+                </a>
+                <a class="mm-tile" href="Product-VertiGo.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/c287efd86bc52263f81ed59a0408461f" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">VertiGo</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Tumblers, cups and bottles</span>
+                  <span style="font-size: 14px; font-weight: 600">$4,999</span>
+                </a>
+              </div>
+            </div>
+            <div style="border-top: 1px solid #ededf0">
+              <div style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 40px) 16px; display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 700">
+                <a href="Compare.dc.html" style="text-decoration: none; padding: 0 14px">Compare all machines →</a>
+                <a href="Finder.dc.html" style="text-decoration: none">Not sure? Help me choose →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="Accessories.dc.html" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Accessories<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 36px clamp(20px, 4vw, 40px) 44px">
+              <div class="mx" style="position: relative; min-height: 300px; display: flex; gap: 36px; padding-right: 390px">
+                <div style="flex: none; width: 300px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop accessories</span>
+                  <a class="mx-l" href="Acc-rotary.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Rotary</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/1cbdfb8733cce81cc126518142c23c85" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Rotary</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Engrave tumblers, pens and bottles</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: PiBurn OMNI · $1,979</div></div>
+                  <a class="mx-l" href="Acc-fume.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Fume extraction</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/0550b69c968c01b8feb6dd1a18d2decb" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Fume extraction</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filter smoke when you cannot vent outside</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: FiltraBox Micro · $1,995</div></div>
+                  <a class="mx-l" href="Acc-cooling.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Cooling</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11zM9.5 15h5M12 12.5v5"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Cooling</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Water chillers for glass-tube machines</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: OneLaser Chiller · $699</div></div>
+                  <a class="mx-l" href="Acc-optics.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Optics and parts</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M9.6 9.8a3 3 0 0 1 2.4-1.2"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Optics and parts</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Lenses, mirrors and replacement tubes</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Lenses from $49 · mirror kits from $39</div></div>
+                  <a class="mx-l" href="Acc-upgrades.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Upgrades</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/aa0a034d0d5f34dac8a928e219885192" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Upgrades</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Add capacity to the machine you have</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: X Series riser base · $599</div></div>
+                  <a class="mx-l" href="Acc-software.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Software and training</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4.5h17a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1zM9 20.5h6M12 16.5v4"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Software and training</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Design software and setup help</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">LightBurn Pro license · $199</div></div>
+                  <a class="mx-l" href="Accessories.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">All accessories →</a>
+                </div>
+                <div style="flex: none; width: 180px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop by machine</span>
+                  <a class="mx-l" href="Fits-xrf.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">XRF Series</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/5be666997ed26b6bbe5fc6cf30966de3" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for XRF Series</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the XRF Series.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="Fits-cobra.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Cobra Series</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/86625a2389f55d71d48eaf2de4be5769" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for Cobra Series</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the Cobra Series.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="Fits-hydra.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Hydra Gen2</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/0b2a76c9d5cdb1442b31e2bd54d82503" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for Hydra Gen2</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the Hydra Gen2.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="Fits-vertigo.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">VertiGo</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/c287efd86bc52263f81ed59a0408461f" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for VertiGo</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the VertiGo.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                </div>
+                <div style="flex: none; width: 200px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Help</span>
+                  <a class="mx-l" href="Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Will it fit my machine?</a>
+                  <a class="mx-l" href="Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Talk to an engineer</a>
+                  <a class="mx-l" href="Support.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Setup guides and videos</a>
+                  <a class="mx-l" href="Warranty.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Warranty and returns</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="Materials.dc.html" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Materials<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 36px clamp(20px, 4vw, 40px) 44px">
+              <div class="mx" style="position: relative; min-height: 300px; display: flex; gap: 36px; padding-right: 390px">
+                <div style="flex: none; width: 260px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop materials</span>
+                  <a class="mx-l" href="Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Acrylic sheets</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Acrylic sheets</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">4 finishes · from $29.99</div></div>
+                  <a class="mx-l" href="Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Leatherette sheets</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Leatherette sheets</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">4 finishes · from $59</div></div>
+                  <a class="mx-l" href="Materials.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">All materials →</a>
+                  <div style="margin-top: 18px; display: flex; gap: 10px; align-items: flex-start; max-width: 270px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"></path></svg><span style="font-size: 12px; line-height: 1.5; color: #3f3f46"><b style="color: #111111">Never laser PVC or vinyl.</b> They release chlorine gas that harms you and the machine.</span></div>
+                </div>
+                <div style="flex: none; width: 120px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Acrylic finishes</span>
+                  <a class="mx-l" href="Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Translucent</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Translucent acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$29.99</div></div>
+                  <a class="mx-l" href="Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Frosted matte</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Frosted matte acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$35.99</div></div>
+                  <a class="mx-l" href="Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Mirror</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Mirror acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$35.99</div></div>
+                  <a class="mx-l" href="Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Glitter</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Glitter acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$39.99</div></div>
+                </div>
+                <div style="flex: none; width: 150px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Leatherette finishes</span>
+                  <a class="mx-l" href="Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">1.0 mm no-foam</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">1.0 mm no-foam leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$59</div></div>
+                  <a class="mx-l" href="Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">1.5 mm heritage</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">1.5 mm heritage leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                  <a class="mx-l" href="Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Carbon fiber</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Carbon fiber leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                  <a class="mx-l" href="Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Metallic texture</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Metallic texture leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                </div>
+                <div style="flex: none; width: 170px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Help</span>
+                  <a class="mx-l" href="https://www.1laser.com/pages/laser-cutter-engraving-settings-for-different-materials" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Material settings chart ↗</a>
+                  <a class="mx-l" href="Finder.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Which machine suits my materials?</a>
+                  <a class="mx-l" href="Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Ask an engineer</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="Support.dc.html" style="text-decoration: none">Support</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 20px">
+        <a class="d-only" href="Finder.dc.html" style="background: #111111; color: #ffffff; text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 40px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3.5 11.6 8a3 3 0 0 0 1.9 1.9L18 11.5l-4.5 1.6a3 3 0 0 0-1.9 1.9L10 19.5l-1.6-4.5a3 3 0 0 0-1.9-1.9L2 11.5l4.5-1.6A3 3 0 0 0 8.4 8zM18 2.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"></path></svg>Help me choose</a>
+        <a class="d-only" href="Engineer.dc.html" style="background: #D92D0C; color: #ffffff; text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 40px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14.5h2a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 6 20.5H5.5A1.5 1.5 0 0 1 4 19zM20 14.5h-2a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 20 19z"></path></svg>
+          Talk to an engineer
+        </a>
+        <a href="Search.dc.html" aria-label="Search" style="padding: 10px; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zM20.5 20.5l-4.2-4.2"></path></svg></a>
+        <a class="d-only" href="https://www.1laser.com/account/login" target="_blank" rel="noopener" aria-label="Account" style="padding: 10px; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4.5 21v-1.5A4.5 4.5 0 0 1 9 15h6a4.5 4.5 0 0 1 4.5 4.5V21"></path></svg></a>
+        <a href="Cart.dc.html" aria-label="Cart" style="padding: 10px; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3h2.2l2.5 11.6a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.95-1.55L21.5 7H5.6M8.5 18.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8zM18 18.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8z"></path></svg></a>
+        <a class="m-only" href="M-Menu.dc.html" aria-label="Menu" style="display: none; padding: 10px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"></path></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Breadcrumb" style="max-width: 1280px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 40px) 0; font-size: 13px; color: #5d5d64; display: flex; gap: 8px; flex-wrap: wrap">
+    <a href="Main.dc.html" style="color: #5d5d64">Home</a><span>/</span>
+    <a href="Main.dc.html" style="color: #5d5d64">Machines</a><span>/</span>
+    <a href="Main.dc.html" style="color: #5d5d64">{{ p.famName }}</a><span>/</span>
+    <span style="color: #111111">{{ p.name }}</span>
+  </nav>
+
+  <!-- Buy area: gallery + buy box -->
+  <section style="max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 40px) 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+    <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+      <div style="{{ gal.boxStyle }}">
+        <img src="{{ gal.src }}" alt="{{ gal.alt }}" style="{{ gal.imgStyle }}">
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+        <button onClick="{{ gal.front }}" aria-pressed="{{ gal.frontOn }}" aria-label="Show front view" style="{{ gal.frontStyle }}"><img src="{{ p.img }}" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></button>
+        <button onClick="{{ gal.scene }}" aria-pressed="{{ gal.sceneOn }}" aria-label="Show workshop photo" style="{{ gal.sceneStyle }}"><img src="{{ p.scene }}" alt="" style="width: 100%; height: 100%; object-fit: cover"></button>
+        <div style="border: 1px dashed #cfcfd5; border-radius: 10px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #6a6a71; text-align: center; padding: 8px">[Sample work photo]</div>
+        <div style="border: 1px dashed #cfcfd5; border-radius: 10px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #6a6a71; text-align: center; padding: 8px">[Setup video]</div>
+      </div>
+      <!-- What it does best: under the gallery, visible on arrival -->
+      <section aria-label="What it does best" style="margin-top: 8px; background: #f5f5f7; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+          <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase">What it does best</span>
+          <span style="font-size: 12px; color: #6a6a71">Compared across OneLaser machines</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+          <sc-for list="{{ skills }}" as="sk" hint-placeholder-count="2">
+            <div role="img" aria-label="{{ sk.aria }}" style="display: flex; flex-direction: column; gap: 8px">
+              <span style="display: flex; align-items: center; gap: 8px">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ sk.icon }}"></path></svg>
+                <span style="font-size: 14px; font-weight: 700">{{ sk.name }}</span>
+              </span>
+              <span style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px">
+                <sc-for list="{{ sk.bars }}" as="b" hint-placeholder-count="3">
+                  <span style="{{ b.style }}"></span>
+                </sc-for>
+              </span>
+              <span style="font-size: 13px; color: #3f3f46">{{ sk.label }}</span>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px">
+          <sc-for list="{{ p.mats }}" as="mt" hint-placeholder-count="6">
+            <span style="background: #ffffff; border: 1px solid #e6e6ea; border-radius: 999px; padding: 5px 11px; font-size: 13px; font-weight: 600">{{ mt }}</span>
+          </sc-for>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; font-size: 14px; padding-top: 12px; border-top: 1px solid #e6e6ea">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ sizeIcon }}"></path></svg>
+          <span><strong>{{ p.sizeLine }}</strong> · {{ p.best }}</span>
+        </div>
+      </section>
+    </div>
+
+    <div style="flex: 1 1 400px; max-width: 520px; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #c9290b">{{ p.famName }}</p>
+        <h1 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: 44px; line-height: 1; text-transform: uppercase">{{ p.name }}</h1>
+        <a href="#reviews" style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #5d5d64; text-decoration: none">
+          <span role="img" aria-label="4.2 out of 5 stars" style="display: flex; gap: 1px">
+            <sc-for list="{{ brandStars }}" as="bs" hint-placeholder-count="5">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="{{ bs.fill }}"></path></svg>
+            </sc-for>
+          </span>
+          <span><strong style="color: #111111">4.2</strong> on Trustpilot (86) · OneLaser overall</span>
+        </a>
+      </div>
+
+      <sc-if value="{{ hasModels }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-size: 15px; font-weight: 700">Size</span>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap">
+            <sc-for list="{{ chips }}" as="mc" hint-placeholder-count="4">
+              <a href="{{ mc.href }}" aria-current="{{ mc.current }}" style="{{ mc.style }}">{{ mc.label }}</a>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+          <span style="font-size: 40px; font-weight: 700">{{ v.price }}</span>
+          <sc-if value="{{ v.onSale }}" hint-placeholder-val="{{ true }}">
+            <span style="font-size: 18px; color: #6a6a71; text-decoration: line-through">{{ v.was }}</span>
+            <span style="background: #E7310E; color: #ffffff; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 999px">{{ v.save }}</span>
+          </sc-if>
+        </div>
+        <span style="font-size: 14px; color: #5d5d64">{{ v.priceNote }}</span>
+      </div>
+
+      <sc-if value="{{ hasConfigs }}" hint-placeholder-val="{{ true }}">
+        <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+          <legend style="font-size: 15px; font-weight: 700; margin-bottom: 10px; padding: 0">Configuration</legend>
+          <sc-for list="{{ options }}" as="o" hint-placeholder-count="2">
+            <button onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="{{ o.style }}">
+              <span style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline">
+                <span style="font-size: 16px; font-weight: 700">{{ o.name }}</span>
+                <span style="font-size: 16px; font-weight: 700">{{ o.price }}</span>
+              </span>
+              <span style="font-size: 14px; color: #5d5d64; line-height: 1.45">{{ o.note }}</span>
+            </button>
+          </sc-for>
+        </fieldset>
+      </sc-if>
+
+      <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M5 5h14a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 19 19H5a2.5 2.5 0 0 1-2.5-2.5v-9A2.5 2.5 0 0 1 5 5zM2.5 10h19M6.5 15h3"></path></svg>
+        <span>Pay over time with Shop Pay Installments: 3, 6 or 12 payments, 0–36% APR, subject to approval. Business financing also available. <a href="Financing.dc.html" style="font-weight: 600">See financing options</a></span>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <button onClick="{{ openCart }}" style="background: #111111; color: #ffffff; border: 0; border-radius: 999px; font-family: inherit; font-size: 16px; font-weight: 700; min-height: 56px; cursor: pointer">Add to cart · {{ v.price }}</button>
+        <a href="Engineer.dc.html" style="border: 1.5px solid #111111; border-radius: 999px; font-size: 16px; font-weight: 700; min-height: 52px; text-decoration: none; display: flex; align-items: center; justify-content: center">Talk to a laser engineer first</a>
+      </div>
+
+      <ul style="list-style: none; margin: 0; padding: 20px 0 0; border-top: 1px solid #e6e6ea; display: flex; flex-direction: column; gap: 14px">
+        <sc-for list="{{ terms }}" as="t" hint-placeholder-count="4">
+          <li style="display: flex; gap: 14px; align-items: flex-start">
+            <span style="width: 40px; height: 40px; flex: none; border-radius: 999px; background: #f5f5f7; display: flex; align-items: center; justify-content: center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ t.icon }}"></path></svg>
+            </span>
+            <span style="display: flex; flex-direction: column; gap: 2px; padding-top: 2px">
+              <a href="{{ t.href }}" style="font-size: 15px; font-weight: 700">{{ t.title }}</a>
+              <span style="font-size: 13px; color: #5d5d64; line-height: 1.45">{{ t.note }}</span>
+            </span>
+          </li>
+        </sc-for>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-label="At a glance" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px) 72px">
+    <div style="background: #f5f5f7; border-radius: 20px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 28px">
+      <span style="align-self: flex-start; background: #ebc54c; color: #111111; font-family: Archivo, Inter, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; padding: 8px 18px; border-radius: 999px">At a glance · {{ v.short }}</span>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px 24px">
+        <sc-for list="{{ glance }}" as="g" hint-placeholder-count="8">
+          <div style="display: flex; gap: 16px; align-items: center">
+            <div style="width: 60px; height: 60px; flex: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ g.icon }}"></path></svg>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 20px; font-weight: 600; line-height: 1.2">{{ g.value }}</span>
+              <span style="font-size: 14px; color: #5d5d64">{{ g.label }}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="On this page" style="border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; gap: 32px; flex-wrap: wrap; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em">
+      <a href="#need" style="text-decoration: none; padding: 18px 0; border-bottom: 3px solid #E7310E">What you need</a>
+      <a href="#overview" style="text-decoration: none; padding: 18px 0">Overview</a>
+      <a href="#videos" style="text-decoration: none; padding: 18px 0">Videos</a>
+      <a href="#specs" style="text-decoration: none; padding: 18px 0">Specs</a>
+      <a href="#compare" style="text-decoration: none; padding: 18px 0">Compare</a>
+      <a href="#reviews" style="text-decoration: none; padding: 18px 0">Reviews</a>
+    </div>
+  </nav>
+
+  <section id="need" style="max-width: 1280px; margin: 0 auto; padding: 72px clamp(20px, 4vw, 40px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 48px">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 44px); line-height: 1; text-transform: uppercase">What you need to run it</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #5d5d64">Everything a {{ v.short }} needs on day one, with prices, so the total holds no surprises.</p>
+      </div>
+      <div style="flex: 2 1 560px; display: flex; flex-direction: column; border: 1px solid #e6e6ea; border-radius: 16px; overflow: hidden">
+        <sc-for list="{{ need }}" as="n" hint-placeholder-count="5">
+          <div style="display: flex; gap: 16px; align-items: center; padding: 20px 24px; border-bottom: 1px solid #ededf0; flex-wrap: wrap">
+            <span style="width: 44px; height: 44px; flex: none; border-radius: 999px; background: #f5f5f7; display: flex; align-items: center; justify-content: center">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ n.icon }}"></path></svg>
+            </span>
+            <span style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 3px">
+              <span style="font-size: 16px; font-weight: 700">{{ n.item }}</span>
+              <span style="font-size: 14px; color: #5d5d64; line-height: 1.45">{{ n.detail }}</span>
+            </span>
+            <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 120px">
+              <span style="font-size: 16px; font-weight: 700">{{ n.price }}</span>
+              <span style="{{ n.tagStyle }}">{{ n.tag }}</span>
+            </span>
+          </div>
+        </sc-for>
+        <div style="display: flex; justify-content: space-between; gap: 16px; padding: 22px 24px; background: #f5f5f7; flex-wrap: wrap">
+          <span style="font-size: 16px; font-weight: 700">Machine + required items</span>
+          <span style="font-size: 22px; font-weight: 700">{{ v.total }}</span>
+        </div>
+        <p style="margin: 0; padding: 14px 24px 18px; font-size: 13px; color: #5d5d64; background: #f5f5f7">{{ v.totalNote }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" style="background: #111111; color: #ffffff">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 80px clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 40px">
+      <div style="max-width: 760px; display: flex; flex-direction: column; gap: 16px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 48px); line-height: 1; text-transform: uppercase">{{ p.title }}</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #d6d6dc">{{ p.text }}</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+        <sc-for list="{{ highlights }}" as="h" hint-placeholder-count="3">
+          <div style="border: 1px solid #333333; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+            <div style="width: 56px; height: 56px; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ h.icon }}"></path></svg>
+            </div>
+            <h3 style="margin: 0; font-size: 20px; font-weight: 700">{{ h.title }}</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #b9b9c0">{{ h.text }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="max-width: 1280px; margin: 0 auto; padding: 80px clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+      <div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 44px); line-height: 1; text-transform: uppercase">See it in real shops</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #5d5d64">Owners and independent reviewers, in their own words. Each video says who made it.</p>
+      </div>
+      <a href="https://www.youtube.com/@OneLaser.Official" target="_blank" rel="noopener" style="font-weight: 700; font-size: 16px">More {{ p.videos.more }} videos on YouTube ↗</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <a href="#videos" aria-label="Play: {{ feat.title }}" style="flex: 999 1 560px; min-width: 0; text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+        <span style="position: relative; aspect-ratio: 16 / 9; border-radius: 16px; background: #1b1b1f; display: flex; align-items: center; justify-content: center; overflow: hidden">
+          <span style="position: absolute; left: 16px; bottom: 14px; font-size: 12px; color: #9a9aa2">[YouTube thumbnail]</span>
+          <span style="width: 76px; height: 76px; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 12px rgba(0,0,0,.25)"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#D92D0C"></path></svg></span>
+        </span>
+        <span style="display: flex; flex-direction: column; gap: 8px">
+          <span style="{{ feat.tagStyle }}">{{ feat.tag }}</span>
+          <span style="font-size: 22px; font-weight: 700; line-height: 1.3; color: #111111">{{ feat.title }}</span>
+          <span style="font-size: 14px; color: #5d5d64">{{ feat.channel }}</span>
+        </span>
+      </a>
+      <ul style="flex: 1 1 340px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px">
+        <sc-for list="{{ vids }}" as="vd" hint-placeholder-count="4">
+          <li>
+            <a href="#videos" aria-label="Play: {{ vd.title }}" style="text-decoration: none; display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 168px; flex: none; aspect-ratio: 16 / 9; border-radius: 10px; background: #1b1b1f; display: flex; align-items: center; justify-content: center">
+                <span style="width: 40px; height: 40px; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#D92D0C"></path></svg></span>
+              </span>
+              <span style="display: flex; flex-direction: column; gap: 6px">
+                <span style="{{ vd.tagStyle }}">{{ vd.tag }}</span>
+                <span style="font-size: 15px; font-weight: 700; line-height: 1.35; color: #111111">{{ vd.title }}</span>
+                <span style="font-size: 13px; color: #5d5d64">{{ vd.channel }}</span>
+              </span>
+            </a>
+          </li>
+        </sc-for>
+      </ul>
+    </div>
+  </section>
+
+  <section id="specs" style="max-width: 1280px; margin: 0 auto; padding: 40px clamp(20px, 4vw, 40px) 80px; display: flex; flex-wrap: wrap; gap: 48px">
+    <h2 style="flex: 1 1 260px; margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 44px); line-height: 1; text-transform: uppercase">Specs</h2>
+    <dl style="flex: 2 1 560px; margin: 0; display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 2fr)">
+      <sc-for list="{{ specs }}" as="s" hint-placeholder-count="10">
+        <dt style="padding: 14px 16px 14px 0; border-bottom: 1px solid #ededf0; font-size: 15px; color: #5d5d64">{{ s.k }}</dt>
+        <dd style="margin: 0; padding: 14px 0; border-bottom: 1px solid #ededf0; font-size: 15px; font-weight: 600">{{ s.v }}</dd>
+      </sc-for>
+    </dl>
+  </section>
+
+  <section id="compare" style="background: #f5f5f7">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 80px clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 32px">
+      <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 44px); line-height: 1; text-transform: uppercase">{{ p.compare.title }}</h2>
+      <div style="overflow-x: auto">
+        <table style="width: 100%; min-width: 720px; border-collapse: collapse; background: #ffffff; border-radius: 12px; overflow: hidden; font-size: 15px">
+          <thead>
+            <tr style="text-align: left">
+              <th style="padding: 18px 20px; border-bottom: 1px solid #e6e6ea"></th>
+              <sc-for list="{{ cmpCols }}" as="cc" hint-placeholder-count="3">
+                <th style="{{ cc.style }}"><a href="{{ cc.href }}" style="color: #111111">{{ cc.name }}</a> <span style="font-size: 12px; color: #c9290b">{{ cc.here }}</span></th>
+              </sc-for>
+            </tr>
+          </thead>
+          <tbody>
+            <sc-for list="{{ cmpRows }}" as="cr" hint-placeholder-count="4">
+              <tr>
+                <td style="padding: 16px 20px; border-bottom: 1px solid #ededf0; color: #5d5d64">{{ cr.label }}</td>
+                <sc-for list="{{ cr.cells }}" as="cl" hint-placeholder-count="3">
+                  <td style="{{ cl.style }}">{{ cl.v }}</td>
+                </sc-for>
+              </tr>
+            </sc-for>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" style="max-width: 1280px; margin: 0 auto; padding: 80px clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; align-items: flex-end">
+      <div style="display: flex; flex-direction: column; gap: 12px; max-width: 620px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: clamp(32px, 3.5vw, 44px); line-height: 1; text-transform: uppercase">Reviews</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5d5d64">{{ p.reviews.intro }}</p>
+      </div>
+      <div style="display: flex; gap: 40px; flex-wrap: wrap">
+        <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 30px; font-weight: 700">4.2</span><span style="font-size: 14px; color: #5d5d64">Trustpilot · 86 reviews</span></div>
+        <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 30px; font-weight: 700">4.92</span><span style="font-size: 14px; color: #5d5d64">Store reviews · 90 reviews</span></div>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+      <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="2">
+        <figure style="margin: 0; border: 1px solid #e6e6ea; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+          <sc-if value="{{ r.hasStars }}" hint-placeholder-val="{{ true }}">
+            <div role="img" aria-label="{{ r.aria }}" style="display: flex; gap: 2px">
+              <sc-for list="{{ r.stars }}" as="st" hint-placeholder-count="5">
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="{{ st.fill }}"></path></svg>
+              </sc-for>
+            </div>
+          </sc-if>
+          <blockquote style="margin: 0; font-size: 17px; line-height: 1.55">{{ r.text }}</blockquote>
+          <figcaption style="font-size: 14px; color: #5d5d64">{{ r.who }}</figcaption>
+        </figure>
+      </sc-for>
+    </div>
+    <a href="Reviews.dc.html" style="font-weight: 700; font-size: 16px; align-self: flex-start">Read more owner reviews →</a>
+  </section>
+
+  <section style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px) 80px">
+    <aside aria-label="Talk to an engineer" style="background: #111111; color: #ffffff; border-radius: 20px; padding: clamp(24px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+      <span style="width: 64px; height: 64px; flex: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14.5h2a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 6 20.5H5.5A1.5 1.5 0 0 1 4 19zM20 14.5h-2a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 20 19z"></path></svg>
+      </span>
+      <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: 28px; text-transform: uppercase">Need a second opinion?</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #d6d6dc">{{ secondText }}</p>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+        <a href="Engineer.dc.html" style="background: #D92D0C; color: #ffffff; text-decoration: none; border-radius: 999px; font-size: 15px; font-weight: 700; min-height: 50px; padding: 0 26px; display: inline-flex; align-items: center">Talk to an engineer</a>
+        <a href="tel:+16268004130" style="color: #ffffff; font-size: 14px; font-weight: 600">Or call (626) 800-4130</a>
+      </div>
+    </aside>
+  </section>
+
+  <footer class="ft" style="background: #111111; color: #b9b9c0">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 64px clamp(20px, 4vw, 40px) 32px; display: flex; flex-direction: column; gap: 44px">
+      <div style="display: grid; grid-template-columns: minmax(280px, 1.35fr) repeat(4, minmax(0, 1fr)); gap: 40px 32px">
+        <div class="m-span" style="display: flex; flex-direction: column; gap: 18px">
+          <img src="/_blob/3cabce80b1cf0ef3c1c976fc204c0a1e" alt="OneLaser" style="height: 22px; width: auto; align-self: flex-start">
+          <span style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM9.5 9.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"></path></svg><span>20472 Crescent Bay Dr, STE 104<br>Lake Forest, CA 92630</span></span>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <a href="tel:+16268004130" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span><span style="color: #ffffff; font-weight: 600">Phone:</span> 626-800-4130</span></a>
+            <a href="mailto:ts@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3.5-3.5 8-8-1.3-1.3a4 4 0 0 1-1.5-1.9zM14.7 6.3 9 12M3 21l6-6"></path></svg><span><span style="color: #ffffff; font-weight: 600">Tech Support:</span> ts@1laser.com</span></a>
+            <a href="mailto:cs@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5a7.5 7.5 0 0 1 15 0"></path></svg><span><span style="color: #ffffff; font-weight: 600">Customer Support:</span> cs@1laser.com</span></a>
+            <a href="mailto:sales@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"></path></svg><span><span style="color: #ffffff; font-weight: 600">Sales Consultation:</span> sales@1laser.com</span></a>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px">
+            <a class="ft-soc" href="https://www.facebook.com/onelaser.official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">Facebook</a>
+            <a class="ft-soc" href="https://www.instagram.com/onelaser.official/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">Instagram</a>
+            <a class="ft-soc" href="https://www.youtube.com/@OneLaser.Official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">YouTube</a>
+            <a class="ft-soc" href="https://www.tiktok.com/@onelaser.official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">TikTok</a>
+            <a class="ft-soc" href="https://x.com/OneLaserHQ" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">X (Twitter)</a>
+          </div>
+        </div>
+        <nav aria-label="Community" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Community</span>
+          <a href="https://www.1laser.com/pages/onelaser-rewards" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Purchase Rewards</a>
+          <a href="https://af.uppromote.com/OneLaser/register" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Become Affiliate</a>
+          <a href="https://www.1laser.com/pages/laser-engraving-community" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Join Community</a>
+          <a href="Reviews.dc.html" style="color: #b9b9c0; text-decoration: none">Testimonials</a>
+        </nav>
+        <nav aria-label="Machines" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Machines</span>
+          <a href="Main.dc.html#machines" style="color: #b9b9c0; text-decoration: none">OneLaser Machines</a>
+          <a href="Product-XRF.dc.html" style="color: #b9b9c0; text-decoration: none">X Series</a>
+          <a href="Product-Cobra10.dc.html" style="color: #b9b9c0; text-decoration: none">Cobra Series</a>
+          <a href="Product-Hydra9.dc.html" style="color: #b9b9c0; text-decoration: none">Hydra Gen2 Series</a>
+          <a href="https://www.1laser.com/collections/previous-generation" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Hydra Series</a>
+          <a href="Product-VertiGo.dc.html" style="color: #b9b9c0; text-decoration: none">VertiGo</a>
+          <a href="Accessories.dc.html" style="color: #b9b9c0; text-decoration: none">Laser Accessories</a>
+        </nav>
+        <nav aria-label="Support" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Support</span>
+          <a href="About.dc.html" style="color: #b9b9c0; text-decoration: none">About Us</a>
+          <a href="Support.dc.html" style="color: #b9b9c0; text-decoration: none">Contact Us</a>
+          <a href="Financing.dc.html" style="color: #b9b9c0; text-decoration: none">Financing</a>
+          <a href="https://www.1laser.com/blogs/topic" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Blog Center</a>
+          <a href="FAQ.dc.html#payment" style="color: #b9b9c0; text-decoration: none">Payment Methods</a>
+          <a href="FAQ.dc.html" style="color: #b9b9c0; text-decoration: none">Common FAQ</a>
+          <a href="https://www.1laser.com/pages/laser-cutter-engraving-settings-for-different-materials" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Laser Engraving & Cutting Chart</a>
+        </nav>
+        <nav aria-label="Policy" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Policy</span>
+          <a href="Shipping.dc.html" style="color: #b9b9c0; text-decoration: none">Shipping Policy</a>
+          <a href="https://www.1laser.com/pages/privacy-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Privacy Policy</a>
+          <a href="Returns.dc.html" style="color: #b9b9c0; text-decoration: none">Refund Policy</a>
+          <a href="https://www.1laser.com/pages/terms-of-service" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Terms of Service</a>
+          <a href="Warranty.dc.html" style="color: #b9b9c0; text-decoration: none">Warranty Policy</a>
+          <a href="https://www.1laser.com/pages/pre-order-backorder-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Pre & Backorder Policy</a>
+          <a href="https://www.1laser.com/pages/onelaser-giveaway-general-terms-conditions" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Giveaway General Terms & Conditions</a>
+        </nav>
+      </div>
+      <div style="border-top: 1px solid #2c2c31; padding-top: 22px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px">
+        <span>© 2026 OneLaser. All rights reserved.</span>
+        <span style="display: flex; gap: 20px"><a href="https://www.1laser.com/policies/privacy-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Privacy Policy</a><a href="https://www.1laser.com/policies/terms-of-service" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Terms of Service</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="m-only buybar" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #ffffff; border-top: 1px solid #e6e6ea; padding: 12px 16px; gap: 12px; align-items: center; justify-content: space-between; box-shadow: 0 -8px 24px rgba(0,0,0,.08); font-family: Inter, system-ui, sans-serif"><span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 12px; color: #5d5d64">{{ p.name }}</span><span style="font-size: 18px; font-weight: 800">{{ v.price }}</span></span><button onClick="{{ openCart }}" style="flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #111111; color: #ffffff; border: 0; font-family: inherit; font-size: 15px; font-weight: 700; text-decoration: none; cursor: pointer">Add to cart</button></div>
+  <sc-if value="{{ cartOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 100">
+      <div onClick="{{ closeCart }}" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(17,17,17,.45)"></div>
+      <aside role="dialog" aria-label="Your cart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 440px; max-width: 100%; background: #ffffff; display: flex; flex-direction: column; box-shadow: -16px 0 40px rgba(0,0,0,.18); font-family: Inter, system-ui, sans-serif; color: #111111">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid #ededf0">
+          <span style="display: flex; gap: 10px; align-items: center; font-size: 16px; font-weight: 700"><span style="width: 26px; height: 26px; border-radius: 999px; background: #1d6b2a; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Added to your cart</span>
+          <button onClick="{{ closeCart }}" aria-label="Close cart" style="background: none; border: 0; padding: 8px; cursor: pointer; display: flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+        </div>
+        <div style="flex: 1; overflow: auto; padding: 20px 24px; display: flex; flex-direction: column; gap: 22px">
+          <div style="display: flex; gap: 14px; align-items: center">
+            <span style="width: 76px; height: 76px; flex: none; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; overflow: hidden">
+              <sc-if value="{{ dr.hasImg }}" hint-placeholder-val="{{ true }}"><img src="{{ dr.img }}" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></sc-if>
+              <sc-if value="{{ dr.noImg }}" hint-placeholder-val="{{ false }}"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ dr.icon }}"></path></svg></sc-if>
+            </span>
+            <span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; font-weight: 700">{{ dr.name }}</span><span style="font-size: 13px; color: #5d5d64">{{ dr.sub }}</span></span>
+            <span style="font-size: 15px; font-weight: 700">{{ dr.price }}</span>
+          </div>
+          <sc-if value="{{ dr.hasAddons }}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5d5d64">Pairs well with it</span>
+              <sc-for list="{{ dr.addons }}" as="a" hint-placeholder-count="3">
+                <div style="display: flex; gap: 12px; align-items: center; border: 1px solid #ededf0; border-radius: 12px; padding: 10px 12px">
+                  <a href="{{ a.href }}" style="flex: 1; display: flex; flex-direction: column; gap: 2px; text-decoration: none"><span style="font-size: 14px; font-weight: 600">{{ a.name }}</span><span style="font-size: 13px; color: #5d5d64">{{ a.price }}</span></a>
+                  <button onClick="{{ a.toggle }}" aria-pressed="{{ a.pressed }}" style="{{ a.style }}">{{ a.label }}</button>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+        <div style="border-top: 1px solid #ededf0; padding: 18px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 800"><span>Subtotal</span><span>{{ dr.subtotal }}</span></div>
+          <span style="font-size: 13px; color: #5d5d64; line-height: 1.45">{{ dr.ship }}</span>
+          <span style="font-size: 13px; color: #5d5d64; line-height: 1.45">30-day returns. A 25% restocking fee applies unless the item is defective, and shipping isn’t refunded. <a href="Returns.dc.html" style="color: #5d5d64; font-weight: 600">How returns work</a></span>
+          <a href="ThankYou.dc.html" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; background: #111111; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700">Check out</a>
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px">
+            <a href="ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #5a31f4; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700">Shop Pay</a>
+            <a href="ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #ffc439; color: #111111; text-decoration: none; font-size: 14px; font-weight: 700">PayPal</a>
+            <a href="ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #111111; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700">Apple Pay</a>
+          </div>
+          <a href="Cart.dc.html" style="text-align: center; font-size: 14px; font-weight: 700; padding-top: 4px">View cart</a>
+        </div>
+      </aside>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"model":{"editor":"enum","options":["xrf","cobra8","cobra10","cobra14","hydra7","hydra9","hydra13","hydra16","vertigo"],"default":"__MODEL__"},"$preview":{"width":1440,"height":__H__}}'>
+
+function money(x) { var s = x.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); return '$' + (s.slice(-3) === '.00' ? s.slice(0, -3) : s); }
+function drawerVals(self, b) {
+  var added = self.state.added || {};
+  var total = b.price;
+  var adds = (b.addons || []).map(function (a) {
+    var on = !!added[a.id]; if (on) total += a.price;
+    return { name: a.name, price: money(a.price), href: a.href, pressed: on ? 'true' : 'false', label: on ? 'Added' : 'Add',
+      style: 'flex: none; min-width: 72px; min-height: 36px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer; ' + (on ? 'background: #1d6b2a; color: #ffffff; border: 0' : 'background: #ffffff; color: #111111; border: 1.5px solid #111111'),
+      toggle: function () { var n = Object.assign({}, self.state.added || {}); n[a.id] = !n[a.id]; self.setState({ added: n }); } };
+  });
+  return { hasImg: !!b.img, noImg: !b.img, img: b.img || '', icon: b.icon || '', name: b.name, sub: b.sub, price: money(b.price),
+    hasAddons: adds.length > 0, addons: adds, subtotal: money(total), ship: b.ship };
+}
+
+var ADDONS = {"xrf": [{"id": "piburn-v", "name": "PiBurn V", "price": 1049, "href": "Item-piburn-v.dc.html"}, {"id": "air-assist", "name": "Air Assist Control", "price": 299, "href": "Item-air-assist.dc.html"}, {"id": "lightburn", "name": "LightBurn Pro license", "price": 199, "href": "Item-lightburn.dc.html"}], "cobra": [{"id": "multi-rotary", "name": "Multi-Function Rotary Axis", "price": 399, "href": "Item-multi-rotary.dc.html"}, {"id": "lightburn", "name": "LightBurn Pro license", "price": 199, "href": "Item-lightburn.dc.html"}, {"id": "training", "name": "1-on-1 engineer training", "price": 79.99, "href": "Item-training.dc.html"}], "hydra": [{"id": "omni", "name": "PiBurn OMNI", "price": 1979, "href": "Item-omni.dc.html"}, {"id": "lightburn", "name": "LightBurn Pro license", "price": 199, "href": "Item-lightburn.dc.html"}, {"id": "training", "name": "1-on-1 engineer training", "price": 79.99, "href": "Item-training.dc.html"}], "vertigo": [{"id": "lightburn", "name": "LightBurn Pro license", "price": 199, "href": "Item-lightburn.dc.html"}, {"id": "training", "name": "1-on-1 engineer training", "price": 79.99, "href": "Item-training.dc.html"}]};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cfg: 0, cart: false, added: {}, photo: 0 };
+  }
+  renderVals() {
+    var self = this;
+    // One template for every machine page. Product facts: src/data/catalog.json and stories.json in the GitHub draft.
+    var ALL = __DATA__;
+    var p = ALL[this.props.model || '__MODEL__'] || ALL['__MODEL__'];
+    var c = function (x, y, r) { return 'M' + (x - r) + ' ' + y + 'a' + r + ' ' + r + ' 0 1 0 ' + (2 * r) + ' 0a' + r + ' ' + r + ' 0 1 0 ' + (-2 * r) + ' 0'; };
+    var I = {
+      bolt: 'M13 2.5 4.5 13.5H11l-1 8 8.5-11H12l1-8z',
+      area: 'M5 4.5h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2zM7 12h10M9 10l-2 2 2 2M15 10l2 2-2 2',
+      cup: 'M6 3.5h12l-1.5 17h-9zM6.4 8h11.2',
+      gauge: 'M4.2 17.5a8.5 8.5 0 1 1 15.6 0M12 13.5l4.2-4.2' + c(12, 13.5, 1.3),
+      accel: 'M3 17.5l6-6 4 4 8-8M15 7.5h6v6',
+      dpi: 'M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 9h.01M12 9h.01M15 9h.01M9 12h.01M12 12h.01M15 12h.01M9 15h.01M12 15h.01M15 15h.01',
+      crosshair: c(12, 12, 3.5) + 'M12 2.5v5M12 16.5v5M2.5 12h5M16.5 12h5',
+      shield: 'M20 12.5c0 5-3.5 7.6-7.6 9a1.2 1.2 0 0 1-.8 0C7.5 20.1 4 17.5 4 12.5V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1zM9 12l2 2 4-4',
+      headset: 'M4 15v-3a8 8 0 0 1 16 0v3M4 14.5h2a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 6 20.5H5.5A1.5 1.5 0 0 1 4 19zM20 14.5h-2a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 20 19z',
+      refresh: 'M3.5 12a8.5 8.5 0 0 1 14.6-5.9L20.5 8.5M20.5 3.5v5h-5M20.5 12a8.5 8.5 0 0 1-14.6 5.9L3.5 15.5M3.5 20.5v-5h5',
+      truck: 'M2.5 6h11v11h-11zM13.5 10h4.2l3.3 3.6V17h-7.5' + c(6.5, 17.5, 1.8) + c(17, 17.5, 1.8),
+      target: c(12, 12, 9) + c(12, 12, 5) + c(12, 12, 1.2),
+      fan: c(12, 12, 1.6) + 'M12 10.4C12 7 12.6 4 15 4s2.6 3.2.2 5.1M13.6 12c3.4 0 6.4.6 6.4 3s-3.2 2.6-5.1.2M12 13.6c0 3.4-.6 6.4-3 6.4s-2.6-3.2-.2-5.1M10.4 12C7 12 4 11.4 4 9s3.2-2.6 5.1-.2',
+      drop: 'M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z',
+      wind: 'M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7',
+      screen: 'M3.5 4.5h17a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1zM9 20.5h6M12 16.5v4',
+      machine: 'M3 7h18v10H3zM3 11h18M7 17v3M17 17v3',
+      camera: 'M4 7.5h3l1.5-2h7l1.5 2h3a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5z' + c(12, 13, 3.5),
+      power: 'M12 3v8M6.4 6.4a8 8 0 1 0 11.2 0',
+      grow: 'M4 20h16M7 20v-6M12 20V9M17 20V4',
+      door: 'M3 6h18M3 18h18M7 6v12M17 6v12M10 12h4M12 10l2 2-2 2',
+      clock: c(12, 12, 9) + 'M12 7v5l3 2'
+    };
+    var money = function (n) { return '$' + n.toLocaleString('en-US'); };
+    var k = Math.min(this.state.cfg, p.configs.length - 1);
+    var cf = p.configs[k];
+    var air = cf.cooling === 'air';
+    var tag = function (kind) {
+      var base = 'font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; ';
+      if (kind === 'req') return base + 'background: #fff1ed; color: #b3260a';
+      if (kind === 'inc') return base + 'background: #e5f4e4; color: #1d6b2a';
+      return base + 'background: #ededf0; color: #4d4d54';
+    };
+    var vtag = function (kind) {
+      var base = 'align-self: flex-start; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; ';
+      var label = { indie: 'Independent review', story: 'OneLaser customer story', brand: 'OneLaser video', setup: 'Owner setup guide' }[kind];
+      return { label: label, style: kind === 'indie' || kind === 'setup' ? base + 'background: #e5f4e4; color: #1d6b2a' : base + 'background: #ededf0; color: #4d4d54' };
+    };
+    var short = p.configs.length > 1 ? p.name.replace(' Gen2', '') + ' ' + cf.id.charAt(0).toUpperCase() + cf.id.slice(1) : p.name;
+    if (p.id === 'xrf') short = cf.id === 'riser' ? 'XRF + Riser Base' : 'XRF';
+    var onSale = !!cf.was;
+    var total = cf.price + (cf.chiller ? 699 : 0);
+    var v = {
+      short: short, price: money(cf.price), was: onSale ? money(cf.was) : '', save: onSale ? 'Save ' + money(cf.was - cf.price) : '', onSale: onSale,
+      priceNote: onSale ? 'Black Friday price. Ends Nov 30.' : 'The Black Friday saving applies to the ' + p.configs[0].name.split(' ·')[0] + ' configuration.',
+      total: money(total),
+      totalNote: p.ship === 'free' ? 'Ventilation choice and optional software are added at checkout. Shipping is free.' : 'Ventilation choice, optional software and freight are added at checkout.'
+    };
+    var optStyle = function (sel) { return 'text-align: left; font-family: inherit; color: #111111; cursor: pointer; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 12px; min-height: 44px; background: #ffffff; border: ' + (sel ? '2px solid #111111' : '1px solid #d4d4da'); };
+    var chipStyle = function (here) { return 'text-decoration: none; font-size: 15px; font-weight: 700; min-height: 44px; padding: 0 18px; border-radius: 999px; display: inline-flex; align-items: center; ' + (here ? 'background: #111111; color: #ffffff; border: 1px solid #111111' : 'background: #ffffff; color: #111111; border: 1px solid #d4d4da'); };
+    var feat = p.videos.feat; var ft = vtag(feat[2]);
+    var cellStyle = function (here) { return 'padding: 16px 20px; border-bottom: 1px solid #ededf0' + (here ? '; background: #fff1ed; font-weight: 600' : ''); };
+    return {
+      gal: { src: this.state.photo ? p.scene : p.img, alt: p.name + (this.state.photo ? ' in a workshop' : ', front view'),
+        boxStyle: 'background: #f5f5f7; border-radius: 16px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box; padding: ' + (this.state.photo ? '0' : '40px'),
+        imgStyle: this.state.photo ? 'width: 100%; height: 100%; object-fit: cover' : 'max-width: 100%; max-height: 100%; object-fit: contain',
+        front: function () { self.setState({ photo: 0 }); }, scene: function () { self.setState({ photo: 1 }); },
+        frontOn: this.state.photo ? 'false' : 'true', sceneOn: this.state.photo ? 'true' : 'false',
+        frontStyle: this.state.photo ? 'border: 1px solid #e6e6ea; border-radius: 10px; background: #f5f5f7; padding: 8px; aspect-ratio: 1 / 1; cursor: pointer; display: flex; align-items: center; justify-content: center' : 'border: 2px solid #111111; border-radius: 10px; background: #f5f5f7; padding: 8px; aspect-ratio: 1 / 1; cursor: pointer; display: flex; align-items: center; justify-content: center', sceneStyle: this.state.photo ? 'border: 2px solid #111111; border-radius: 10px; background: #f5f5f7; padding: 0; aspect-ratio: 1 / 1; cursor: pointer; overflow: hidden; display: flex' : 'border: 1px solid #e6e6ea; border-radius: 10px; background: #f5f5f7; padding: 0; aspect-ratio: 1 / 1; cursor: pointer; overflow: hidden; display: flex' },
+      cartOpen: !!this.state.cart,
+      openCart: function () { self.setState({ cart: true }); },
+      closeCart: function () { self.setState({ cart: false }); },
+      dr: drawerVals(self, { name: p.name, sub: cf.name + (cf.chiller ? ' · with water chiller' : ''), price: total, img: p.img, icon: '', addons: ADDONS[p.fam] || [],
+        ship: p.ship === 'free' ? 'Free freight shipping. Check your delivery date and add a lift gate in your cart.' : 'Ships by freight. Your rate and delivery date show in the cart once you enter a ZIP code. [Freight rate: team to confirm]' }),
+      p: p, v: v,
+      brandStars: [1, 2, 3, 4, 5].map(function (i) { return { fill: i <= 4 ? '#E7310E' : '#d4d4da' }; }),
+      hasModels: p.modelChips.length > 0,
+      skills: [
+        { name: 'Engraving', icon: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3M12 20h8', label: p.engLabel, aria: 'Engraving: ' + p.eng + ' of 3. ' + p.engLabel, bars: [1, 2, 3].map(function (i) { return { style: 'height: 8px; border-radius: 999px; background: ' + (i <= p.eng ? '#E7310E' : '#dcdce1') }; }) },
+        { name: 'Cutting', icon: c(6, 7, 2.5) + c(6, 17, 2.5) + 'M8.2 8.2 20 18M8.2 15.8 20 6', label: cf.cutLabel, aria: 'Cutting: ' + cf.cut + ' of 3. ' + cf.cutLabel, bars: [1, 2, 3].map(function (i) { return { style: 'height: 8px; border-radius: 999px; background: ' + (i <= cf.cut ? '#E7310E' : '#dcdce1') }; }) }
+      ],
+      sizeIcon: p.fam === 'vertigo' ? I.cup : I.area,
+      chips: p.modelChips.map(function (m) { return { label: m.label, href: m.href, current: m.here ? 'page' : 'false', style: chipStyle(m.here) }; }),
+      hasConfigs: p.configs.length > 1,
+      options: p.configs.map(function (o, i) {
+        return { name: o.name, price: money(o.price), note: o.note, pressed: i === k ? 'true' : 'false', style: optStyle(i === k), pick: function () { self.setState({ cfg: i }); } };
+      }),
+      terms: [
+        p.ship === 'free' ? { icon: I.truck, title: 'Free shipping', note: 'Delivery estimate shown at checkout.', href: 'Shipping.dc.html' } : { icon: I.truck, title: 'Freight delivery', note: 'Rate and delivery window shown at checkout.', href: 'Shipping.dc.html' },
+        { icon: I.refresh, title: '30-day returns', note: '25% restocking fee unless defective. Shipping isn’t refunded.', href: 'Returns.dc.html' },
+        { icon: I.shield, title: p.warranty[0], note: p.warranty[1], href: 'Warranty.dc.html' },
+        { icon: I.headset, title: 'U.S.-based laser engineers', note: 'Setup help and support after you buy.', href: 'Support.dc.html' }
+      ],
+      glance: [
+        { icon: I.bolt, value: cf.laser, label: 'Laser power' },
+        p.fam === 'vertigo' ? { icon: I.cup, value: p.area, label: 'Item diameter' } : { icon: I.area, value: p.area, label: 'Work area' },
+        { icon: I.gauge, value: p.speed, label: 'Max engraving speed' },
+        { icon: I.accel, value: p.accel, label: 'Acceleration' },
+        { icon: I.dpi, value: p.dpi, label: 'Max resolution' },
+        { icon: I.crosshair, value: p.acc, label: 'Positioning accuracy' },
+        { icon: air ? I.fan : I.drop, value: air ? 'Air-cooled' : 'Chiller for glass tube', label: 'Cooling' },
+        { icon: I.target, value: p.best, label: 'Best for' }
+      ],
+      need: [
+        { icon: I.machine, item: short, detail: cf.laser + (p.configs.length > 1 ? ' configuration' : ''), price: money(cf.price), tag: 'Required', tagStyle: tag('req') },
+        air ? { icon: I.fan, item: 'Cooling', detail: 'The RF tube is air-cooled. Nothing to add.', price: '$0', tag: 'Built in', tagStyle: tag('inc') }
+            : { icon: I.drop, item: 'Water chiller', detail: 'OneLaser chiller for the glass tube.', price: '$699', tag: 'Required', tagStyle: tag('req') },
+        { icon: I.wind, item: 'Ventilation', detail: 'Vent fumes outdoors, or filter them indoors with a FiltraBox.', price: 'FiltraBox from $1,995', tag: 'Choose one', tagStyle: tag('opt') },
+        { icon: I.screen, item: 'Software', detail: 'LightBurn Pro works with OneLaser machines.', price: 'LightBurn Pro $199', tag: 'Optional', tagStyle: tag('opt') },
+        p.ship === 'free' ? { icon: I.truck, item: 'Shipping', detail: 'Ships free.', price: '$0', tag: 'Included', tagStyle: tag('inc') }
+                          : { icon: I.truck, item: 'Freight delivery', detail: 'Rate depends on your address.', price: 'At checkout', tag: 'Required', tagStyle: tag('req') }
+      ],
+      highlights: p.hlist.map(function (h) { return { icon: I[h[0]], title: h[1], text: h[2] }; }),
+      feat: { title: feat[0], channel: feat[1], tag: ft.label, tagStyle: ft.style },
+      vids: p.videos.list.map(function (x) { var t = vtag(x[2]); return { title: x[0], channel: x[1], tag: t.label, tagStyle: t.style }; }),
+      specs: [{ k: 'Laser source', v: cf.spec }].concat(p.specs.map(function (s) { return { k: s[0], v: s[1] }; })),
+      cmpCols: p.compare.cols.map(function (cc) { return { name: cc.name, href: cc.href, here: cc.here ? 'You are here' : '', style: 'padding: 18px 20px; border-bottom: 1px solid #e6e6ea' + (cc.here ? '; background: #fff1ed' : '') }; }),
+      cmpRows: p.compare.rows.map(function (r) { return { label: r.label, cells: r.cells.map(function (cl) { return { v: cl.v, style: cellStyle(cl.here) }; }) }; }),
+      reviews: p.reviews.items.map(function (r) {
+        return { text: r.text, who: r.who, hasStars: r.stars > 0, aria: r.stars + ' out of 5 stars', stars: [1, 2, 3, 4, 5].map(function (i) { return { fill: i <= r.stars ? '#E7310E' : '#d4d4da' }; }) };
+      }),
+      secondText: p.configs.length > 1
+        ? 'A U.S.-based laser engineer can help you choose between ' + p.configs.map(function (o) { return o.name.split(' ·')[0]; }).join(' and ') + ', and check that ' + p.name + ' fits your space, your materials and your budget. The call is free, with no obligation to buy.'
+        : 'A U.S.-based laser engineer can check that ' + p.name + ' fits your space, your materials and your budget. The call is free, with no obligation to buy.'
+    };
+  }
+}
+</script>
+</body>
+</html>

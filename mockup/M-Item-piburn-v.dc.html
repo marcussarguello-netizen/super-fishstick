@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PiBurn V | OneLaser</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111}a:hover{color:#c9290b}
+body:has(.buybar) .ft{padding-bottom:84px}.ft a:hover{color:#ffffff!important;text-decoration:underline!important}.ft a.ft-soc:hover{border-color:#ffffff!important;text-decoration:none!important}
+.mm{display:none;position:absolute;left:0;right:0;top:100%;z-index:50}.mm-wrap:hover .mm,.mm-wrap:focus-within .mm,.mm.mm-open{display:block}.mm-wrap:hover .mm-chev,.mm-wrap:focus-within .mm-chev{transform:rotate(180deg)}.mm a.mm-tile:hover,.mm a.mm-row:hover{background:#f5f5f7}.mm a.mm-item:hover span:first-child{text-decoration:underline}.mx .pv{position:absolute;top:0;right:0;width:350px;opacity:0;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease;pointer-events:none}.mx a.mx-l:hover,.mx a.mx-l:focus-visible{color:#c9290b!important}.mx a.mx-l:hover+.pv,.mx a.mx-l:focus-visible+.pv{opacity:1;transform:none}
+.m-only{display:none}@media (max-width: 760px){body{overflow-x:hidden}body *{max-width:100%;box-sizing:border-box}.d-only{display:none!important}.m-only{display:flex!important}nav[aria-label="Main"]{display:none!important}h1{font-size:clamp(30px,9vw,40px)!important;line-height:1.04!important}h2{font-size:clamp(19px,5.6vw,24px)!important}[style*="grid-template-columns"]:not([style*="repeat(auto-fit"]){grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns"][style*="repeat(4, minmax(0, 1fr))"],[style*="grid-template-columns: repeat(4, 1fr)"],.m2[style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mkeep[style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}.mcmp[style*="grid-template-columns"]{grid-template-columns:72px repeat(3,minmax(0,1fr))!important;gap:0 8px!important;font-size:12px}.mcmp *{font-size:12px!important}.m-span{grid-column:1/-1!important}[style*="grid-template-columns"]{gap:14px!important}[style*="display: flex"]{flex-wrap:wrap}[style*="display: flex"][style*="flex-direction: column"]{flex-wrap:nowrap}[style*="flex: 1 1 58%"],[style*="flex: 1 1 42%"]{flex-basis:100%!important}main[style*="padding: 40px 56px"],aside[style*="padding: 40px 56px"]{padding:24px 20px!important}aside[style*="position: sticky"],div[style*="position: sticky"]{position:static!important}table{display:block;overflow-x:auto}[style*="padding-top: 88px"],[style*="padding-top: 80px"],[style*="padding-top: 72px"],[style*="padding-top: 64px"],[style*="padding-top: 56px"]{padding-top:36px!important}[style*="padding-bottom: 96px"],[style*="padding-bottom: 80px"],[style*="padding-bottom: 72px"],[style*="padding-bottom: 64px"],[style*="padding-bottom: 56px"]{padding-bottom:36px!important}[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}[style*="padding: 56px"],[style*="padding: 40px;"]{padding:24px!important}[style*="font-size: 52px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:32px!important}.has-bar{padding-bottom:88px}}
+
+sc-if,sc-for{display:contents}@media (max-width: 760px){.k-promo{padding:8px 12px!important;gap:0!important;flex-wrap:nowrap!important;justify-content:center!important;font-size:12.5px!important;white-space:nowrap;overflow:hidden}.k-promo a{display:none!important}.k-promo span{overflow:hidden;text-overflow:ellipsis}.k-hdr{min-height:56px!important;flex-wrap:nowrap!important;gap:0!important;padding:0 6px 0 16px!important;justify-content:space-between!important}.k-hdr>a:first-child img{height:20px!important}.k-hdr>div:last-child{gap:0!important;flex-wrap:nowrap!important;margin-left:auto;align-items:center}.k-hdr>div:last-child>a{padding:11px!important}.k-crumb{flex-wrap:nowrap!important;white-space:nowrap;overflow-x:auto;padding:10px 16px 0!important;font-size:12px!important}.hero{min-height:0!important}.hero>div{padding:26px 20px 28px!important}.hero h1{font-size:30px!important;line-height:1.02!important}.hero p:nth-of-type(2){display:none}.hero>div>div{gap:12px!important}.hero a{flex:1 1 0;min-width:0;justify-content:center;padding:0 14px!important;min-height:48px!important;font-size:15px!important}.hero>div>div>div{margin-top:4px!important;flex-wrap:nowrap!important}.k-prom>div{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;padding:12px 8px!important}.k-prom>div>div{flex-direction:column!important;align-items:center!important;gap:6px!important;text-align:center}.k-prom>div>div>div:first-child{width:36px!important;height:36px!important}.k-prom svg{width:18px!important;height:18px!important}.k-prom>div>div>div:last-child{padding-top:0!important}.k-prom>div>div>div:last-child span:first-child{font-size:11px!important;line-height:1.2;font-weight:700!important}.k-prom>div>div>div:last-child span:nth-child(2){display:none}.k-mach{padding:22px 16px 12px!important}.k-mach>div:first-child{margin-bottom:12px!important;gap:6px!important;align-items:baseline!important}.k-mach>div:first-child p{display:none}.k-mach>div:first-child h2{font-size:22px!important}.k-mach>div:first-child>a{font-size:14px!important}.k-mach [style*="grid-template-columns"]{gap:10px!important}.k-mach article{flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch}.k-cimg{width:128px!important;height:auto!important;min-height:120px;flex:none;padding:8px!important}.k-cimg img{max-height:96px!important}.k-cimg span{top:6px!important;left:6px!important;font-size:10px!important;padding:3px 7px!important}.k-cbody{padding:12px 14px!important;gap:8px!important;min-width:0;justify-content:center}.k-cbody h3{font-size:18px!important}.k-who{font-size:13px!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.k-specs{display:none!important}.k-cprice{border-top:0!important;padding-top:0!important;margin-top:0!important}.k-cprice span:first-child{font-size:18px!important}.k-cta2{min-height:38px!important;padding:0 16px!important;font-size:14px!important;align-self:flex-start}[style*="flex: 1 1 520px"]{flex-basis:100%!important;min-height:200px!important}.k-buysec{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;gap:12px!important;padding:10px 16px 24px!important}.k-buysec{align-items:stretch!important}.k-isec{align-items:stretch!important}.k-gal,.k-buy{display:contents!important}.k-size{gap:6px!important}.k-size>span{font-size:14px!important}.k-size>div{flex-wrap:nowrap!important;overflow-x:auto;gap:6px!important}.k-size a{flex:none;white-space:nowrap;padding:0 14px!important;min-height:40px!important;font-size:14px!important}.k-gal>*{order:9}.k-buy>*{order:5}.k-buysec .k-title{order:1}.k-buysec .k-img{order:2}.k-buysec .k-size{order:3}.k-buysec .k-price{order:4}.k-buysec .k-cfg{order:5}.k-buysec .k-cta{order:6}.k-buysec .k-fin{order:7}.k-buysec .k-thumbs{order:8}.k-buysec .k-terms{order:9}.k-buysec .k-best{order:10}.k-title{gap:6px!important}.k-title h1{font-size:28px!important}.k-img{aspect-ratio:auto!important;height:200px!important;min-height:0!important;border-radius:16px!important}.k-img img{max-height:100%!important}.k-price{gap:2px!important}.k-price>div>span:first-child{font-size:30px!important}.k-price>span{font-size:13px!important}.k-cfg{gap:8px!important}.k-cfg legend{margin-bottom:6px!important}.k-cfg button{padding:10px 12px!important;gap:2px!important}.k-cfg button>span:nth-child(2){font-size:12.5px!important;line-height:1.35!important}.k-cta{gap:8px!important}.k-cta button{min-height:52px!important}.k-cta a{min-height:46px!important;font-size:15px!important}.k-fin{font-size:13px!important;flex-wrap:nowrap!important}.k-best span[style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important}.k-best div[style*="repeat(2"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}*{scrollbar-width:none}*::-webkit-scrollbar{display:none}.k-thumbs[style]{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}.k-thumbs>div{font-size:10px!important;padding:2px!important}.k-terms{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;gap:18px!important;padding:12px 0 0!important}.k-terms li{flex:none;align-items:center!important;gap:8px!important;white-space:nowrap}.k-terms li>span:first-child{width:28px!important;height:28px!important}.k-terms li svg{width:15px!important;height:15px!important}.k-terms li>span:last-child{padding-top:0!important}.k-terms li>span:last-child>span{display:none}.k-terms li a{font-size:13px!important}.k-best{margin-top:0!important;padding:16px!important;gap:12px!important}nav[aria-label="On this page"]>div{flex-wrap:nowrap!important;overflow-x:auto;gap:22px!important;white-space:nowrap;padding:0 16px!important}nav[aria-label="On this page"] a{padding:14px 0!important;font-size:13px!important}section[aria-label="At a glance"]{padding-bottom:36px!important}section[aria-label="At a glance"] [style*="auto-fit"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 12px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div{flex-direction:column;align-items:flex-start!important;gap:8px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div>div:first-child{width:44px!important;height:44px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div span:first-child{font-size:16px!important}.k-isec{display:flex!important;flex-direction:column!important;gap:12px!important;padding:10px 16px 24px!important}.k-ibuy{display:contents!important}.k-ibuy>*{order:5}.k-isec .k-ititle{order:1}.k-isec .k-iimg{order:2}.k-isec .k-iprice{order:3}.k-isec .k-icta{order:6}.k-isec .k-iinfo{order:9}.k-ititle{gap:6px!important}.k-ititle h1{font-size:26px!important}.k-ititle p{font-size:14px!important;line-height:1.4!important}.k-iimg{aspect-ratio:auto!important;height:200px!important;border-radius:16px!important}.k-iimg img{max-height:100%!important;max-width:100%!important;object-fit:contain}.k-iprice span:first-child{font-size:26px!important}.k-icta{gap:8px!important;flex-wrap:nowrap!important}[style*="padding-top: 22px"]>.k-crumb{padding:0!important}.k-iinfo>div{flex-wrap:nowrap!important}.k-iinfo{padding:12px 14px!important;gap:8px!important;font-size:13px!important}a[href^="Item-"]>span:first-child[style*="height: 220px"]{height:130px!important}a[href^="Item-"]>span:first-child[style*="height: 200px"]{height:130px!important}a[href^="Item-"]>span:last-child{padding:10px 12px 12px!important}a[href^="Item-"]>span:last-child>span:nth-child(2){display:none}[style*="padding-top: 64px"],[style*="padding-top: 56px"]{padding-top:26px!important}[style*="padding-bottom: 80px"],[style*="padding-bottom: 64px"],[style*="padding-bottom: 56px"]{padding-bottom:26px!important}}
+</style>
+</helmet>
+<div id="top" style="font-family: Inter, system-ui, sans-serif; color: #111111; background: #ffffff; width: 100%">
+  <div class="k-promo" style="background: #111111; color: #ffffff; padding: 10px 20px; display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px">
+    <span class="d-only" style="font-weight: 600">Black Friday: save up to $3,000 on OneLaser machines. Ends Nov 30.</span><span class="m-only" style="display: none; font-weight: 600">Black Friday: up to $3,000 off · Ends Nov 30</span>
+    <a href="M-Main.dc.html" style="color: #ffffff; text-decoration: underline; font-weight: 600">Shop the sale</a>
+  </div>
+
+  <header style="border-bottom: 1px solid #e6e6ea; background: #ffffff; position: relative; z-index: 40">
+    <div class="k-hdr" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); min-height: 72px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+      <a href="M-Main.dc.html" aria-label="OneLaser home" style="display: flex; align-items: center"><img src="/_blob/d23fee44bd17d5c7ce5f2bea09344bbd" alt="OneLaser" style="height: 22px; width: auto"></a>
+      <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 15px; font-weight: 600; flex: 1 1 auto; align-self: stretch; align-items: center">
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="M-Main.dc.html#machines" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Machines<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 40px) 20px">
+              <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+                <a class="mm-tile" href="M-Product-XRF.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/5be666997ed26b6bbe5fc6cf30966de3" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">XRF Series</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Desktop RF · air-cooled</span>
+                  <span style="font-size: 14px; font-weight: 600">From $4,499</span>
+                </a>
+                <a class="mm-tile" href="M-Product-Cobra10.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/86625a2389f55d71d48eaf2de4be5769" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">Cobra Series</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Big-bed CO₂ cutting on a budget</span>
+                  <span style="font-size: 14px; font-weight: 600">From $3,999</span>
+                </a>
+                <a class="mm-tile" href="M-Product-Hydra9.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/0b2a76c9d5cdb1442b31e2bd54d82503" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">Hydra Gen2</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Production · fast cut and engrave</span>
+                  <span style="font-size: 14px; font-weight: 600">From $7,999</span>
+                </a>
+                <a class="mm-tile" href="M-Product-VertiGo.dc.html" style="text-decoration: none; color: #111111; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                  <span style="height: 130px; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; padding: 12px; box-sizing: border-box"><img src="/_blob/c287efd86bc52263f81ed59a0408461f" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></span>
+                  <span style="font-size: 16px; font-weight: 700">VertiGo</span>
+                  <span style="font-size: 13px; color: #5d5d64; line-height: 1.35; margin-top: -6px">Tumblers, cups and bottles</span>
+                  <span style="font-size: 14px; font-weight: 600">$4,999</span>
+                </a>
+              </div>
+            </div>
+            <div style="border-top: 1px solid #ededf0">
+              <div style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 40px) 16px; display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 700">
+                <a href="M-Compare.dc.html" style="text-decoration: none; padding: 0 14px">Compare all machines →</a>
+                <a href="M-Finder.dc.html" style="text-decoration: none">Not sure? Help me choose →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="M-Accessories.dc.html" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Accessories<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 36px clamp(20px, 4vw, 40px) 44px">
+              <div class="mx" style="position: relative; min-height: 300px; display: flex; gap: 36px; padding-right: 390px">
+                <div style="flex: none; width: 300px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop accessories</span>
+                  <a class="mx-l" href="M-Acc-rotary.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Rotary</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/1cbdfb8733cce81cc126518142c23c85" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Rotary</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Engrave tumblers, pens and bottles</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: PiBurn OMNI · $1,979</div></div>
+                  <a class="mx-l" href="M-Acc-fume.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Fume extraction</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/0550b69c968c01b8feb6dd1a18d2decb" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Fume extraction</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filter smoke when you cannot vent outside</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: FiltraBox Micro · $1,995</div></div>
+                  <a class="mx-l" href="M-Acc-cooling.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Cooling</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11zM9.5 15h5M12 12.5v5"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Cooling</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Water chillers for glass-tube machines</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: OneLaser Chiller · $699</div></div>
+                  <a class="mx-l" href="M-Acc-optics.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Optics and parts</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M9.6 9.8a3 3 0 0 1 2.4-1.2"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Optics and parts</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Lenses, mirrors and replacement tubes</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Lenses from $49 · mirror kits from $39</div></div>
+                  <a class="mx-l" href="M-Acc-upgrades.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Upgrades</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/aa0a034d0d5f34dac8a928e219885192" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Upgrades</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Add capacity to the machine you have</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Top pick: X Series riser base · $599</div></div>
+                  <a class="mx-l" href="M-Acc-software.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Software and training</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 4.5h17a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1zM9 20.5h6M12 16.5v4"></path></svg></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Software and training</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Design software and setup help</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">LightBurn Pro license · $199</div></div>
+                  <a class="mx-l" href="M-Accessories.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">All accessories →</a>
+                </div>
+                <div style="flex: none; width: 180px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop by machine</span>
+                  <a class="mx-l" href="M-Fits-xrf.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">XRF Series</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/5be666997ed26b6bbe5fc6cf30966de3" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for XRF Series</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the XRF Series.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="M-Fits-cobra.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Cobra Series</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/86625a2389f55d71d48eaf2de4be5769" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for Cobra Series</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the Cobra Series.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="M-Fits-hydra.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Hydra Gen2</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/0b2a76c9d5cdb1442b31e2bd54d82503" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for Hydra Gen2</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the Hydra Gen2.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                  <a class="mx-l" href="M-Fits-vertigo.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">VertiGo</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/c287efd86bc52263f81ed59a0408461f" alt="" style="padding: 18px; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Accessories for VertiGo</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Filtered to the parts that fit the VertiGo.</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">Rotaries · fume extraction · upgrades</div></div>
+                </div>
+                <div style="flex: none; width: 200px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Help</span>
+                  <a class="mx-l" href="M-Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Will it fit my machine?</a>
+                  <a class="mx-l" href="M-Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Talk to an engineer</a>
+                  <a class="mx-l" href="M-Support.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Setup guides and videos</a>
+                  <a class="mx-l" href="M-Warranty.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Warranty and returns</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mm-wrap" style="align-self: stretch; display: flex; align-items: center">
+          <a href="M-Materials.dc.html" aria-haspopup="true" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Materials<svg class="mm-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .15s"><path d="m6 9 6 6 6-6"></path></svg></a>
+          <div class="mm" style="background: #ffffff; border-top: 1px solid #e6e6ea; border-bottom: 1px solid #e6e6ea; box-shadow: 0 16px 32px rgba(0,0,0,.10); font-weight: 400">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 36px clamp(20px, 4vw, 40px) 44px">
+              <div class="mx" style="position: relative; min-height: 300px; display: flex; gap: 36px; padding-right: 390px">
+                <div style="flex: none; width: 260px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Shop materials</span>
+                  <a class="mx-l" href="M-Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Acrylic sheets</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Acrylic sheets</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">4 finishes · from $29.99</div></div>
+                  <a class="mx-l" href="M-Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; padding: 5px 0">Leatherette sheets</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Leatherette sheets</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">4 finishes · from $59</div></div>
+                  <a class="mx-l" href="M-Materials.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">All materials →</a>
+                  <div style="margin-top: 18px; display: flex; gap: 10px; align-items: flex-start; max-width: 270px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"></path></svg><span style="font-size: 12px; line-height: 1.5; color: #3f3f46"><b style="color: #111111">Never laser PVC or vinyl.</b> They release chlorine gas that harms you and the machine.</span></div>
+                </div>
+                <div style="flex: none; width: 120px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Acrylic finishes</span>
+                  <a class="mx-l" href="M-Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Translucent</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Translucent acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$29.99</div></div>
+                  <a class="mx-l" href="M-Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Frosted matte</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Frosted matte acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$35.99</div></div>
+                  <a class="mx-l" href="M-Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Mirror</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Mirror acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$35.99</div></div>
+                  <a class="mx-l" href="M-Item-acrylic.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Glitter</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/7e3b26b80af609d4da4ec179f42a50f3" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Glitter acrylic</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">1/8 in thick · 12 × 12 in · pack of 4</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$39.99</div></div>
+                </div>
+                <div style="flex: none; width: 150px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Leatherette finishes</span>
+                  <a class="mx-l" href="M-Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">1.0 mm no-foam</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">1.0 mm no-foam leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$59</div></div>
+                  <a class="mx-l" href="M-Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">1.5 mm heritage</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">1.5 mm heritage leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                  <a class="mx-l" href="M-Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Carbon fiber</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Carbon fiber leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                  <a class="mx-l" href="M-Item-leatherette.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 400; line-height: 1.35; padding: 5px 0">Metallic texture</a>
+                  <div class="pv" aria-hidden="true"><div style="height: 220px; border-radius: 16px; overflow: hidden; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/39b653f4d779bd337f5867a6a720421e" alt="" style="width: 100%; height: 100%; object-fit: cover"></div><div style="margin-top: 14px; font-size: 15px; font-weight: 700; color: #111111">Metallic texture leatherette</div><div style="margin-top: 3px; font-size: 13px; color: #5d5d64; line-height: 1.4">Heat-activated adhesive · 12 × 20 in · pack of 5</div><div style="margin-top: 8px; font-size: 13px; font-weight: 600; color: #111111">$64.90</div></div>
+                </div>
+                <div style="flex: none; width: 170px; display: flex; flex-direction: column; gap: 4px">
+                  <span style="font-size: 12px; color: #5d5d64; margin-bottom: 8px">Help</span>
+                  <a class="mx-l" href="https://www.1laser.com/pages/laser-cutter-engraving-settings-for-different-materials" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Material settings chart ↗</a>
+                  <a class="mx-l" href="M-Finder.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Which machine suits my materials?</a>
+                  <a class="mx-l" href="M-Engineer.dc.html" style="text-decoration: none; color: #111111; font-size: 14px; font-weight: 600; line-height: 1.35; padding: 5px 0">Ask an engineer</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="M-Support.dc.html" style="text-decoration: none">Support</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 20px">
+        <a class="d-only" href="M-Finder.dc.html" style="background: #111111; color: #ffffff; text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 40px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3.5 11.6 8a3 3 0 0 0 1.9 1.9L18 11.5l-4.5 1.6a3 3 0 0 0-1.9 1.9L10 19.5l-1.6-4.5a3 3 0 0 0-1.9-1.9L2 11.5l4.5-1.6A3 3 0 0 0 8.4 8zM18 2.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"></path></svg>Help me choose</a>
+        <a class="d-only" href="M-Engineer.dc.html" style="background: #D92D0C; color: #ffffff; text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 40px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14.5h2a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 6 20.5H5.5A1.5 1.5 0 0 1 4 19zM20 14.5h-2a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 20 19z"></path></svg>
+          Talk to an engineer
+        </a>
+        <a href="M-Search.dc.html" aria-label="Search" style="padding: 10px; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zM20.5 20.5l-4.2-4.2"></path></svg></a>
+        <a href="M-Cart.dc.html" aria-label="Cart" style="padding: 10px; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3h2.2l2.5 11.6a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.95-1.55L21.5 7H5.6M8.5 18.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8zM18 18.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8z"></path></svg></a>
+        <a class="m-only" href="M-Menu.dc.html" aria-label="Menu" style="display: none; padding: 10px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"></path></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <div style="max-width: 1280px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 22px"><nav class="k-crumb" aria-label="Breadcrumb" style="display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: #9a9aa1"><a href="M-Main.dc.html" style="color: #5d5d64; text-decoration: none">Home</a><span aria-hidden="true">/</span><a href="M-Accessories.dc.html" style="color: #5d5d64; text-decoration: none">Accessories</a><span aria-hidden="true">/</span><a href="M-Acc-rotary.dc.html" style="color: #5d5d64; text-decoration: none">Rotary</a><span aria-hidden="true">/</span><span style="color: #111111; font-weight: 600">PiBurn V</span></nav></div>
+  <section class="k-isec" style="max-width: 1280px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 24px; padding-bottom: 56px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start">
+    <div class="k-iimg" style="aspect-ratio: 1 / 1; border-radius: 24px; background: #f5f5f7; overflow: hidden; display: flex; align-items: center; justify-content: center"><span style="display: flex; flex-direction: column; align-items: center; gap: 14px"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5h12a2.5 4 0 0 1 0 8H6a2.5 4 0 0 1 0-8zM18 5a2.5 4 0 0 0 0 8M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path></svg><span style="font-size: 13px; color: #5d5d64">[Product photo]</span></span></div>
+    <div class="k-ibuy" style="display: flex; flex-direction: column; gap: 20px">
+      <div class="k-ititle" style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #c9290b">Rotary</span>
+        <h1 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; text-transform: uppercase; line-height: 0.98; font-size: 44px">PiBurn V</h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5d5d64">A roller rotary for tumblers, mugs and cups.</p>
+      </div>
+      <div class="k-iprice" style="display: flex; align-items: baseline; gap: 12px"><span style="font-size: 30px; font-weight: 800">{{ priceText }}</span></div>
+      <span style="display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; align-self: flex-start; background: #e5f4e4; color: #1d6b2a"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d6b2a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Fits: XRF Series</span>
+      <div class="k-icta" style="display: flex; gap: 12px; align-items: stretch">
+        <div style="display: flex; align-items: center; border: 1.5px solid #d4d4da; border-radius: 999px">
+          <button onClick="{{ minus }}" aria-label="One fewer" style="width: 48px; height: 54px; background: none; border: 0; font-size: 22px; cursor: pointer">−</button>
+          <span aria-live="polite" style="min-width: 28px; text-align: center; font-size: 16px; font-weight: 700">{{ qty }}</span>
+          <button onClick="{{ plus }}" aria-label="One more" style="width: 48px; height: 54px; background: none; border: 0; font-size: 22px; cursor: pointer">+</button>
+        </div>
+        <button onClick="{{ openCart }}" style="flex: 1; background: #111111; color: #ffffff; border: 0; border-radius: 999px; font-family: inherit; font-size: 16px; font-weight: 700; min-height: 56px; cursor: pointer">Add to cart · {{ lineTotal }}</button>
+      </div>
+      <div class="k-iinfo" style="display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; border-radius: 16px; background: #f5f5f7">
+        <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7zM4.7 18a1.8 1.8 0 1 0 3.6 0 1.8 1.8 0 1 0-3.6 0M15.2 18a1.8 1.8 0 1 0 3.6 0 1.8 1.8 0 1 0-3.6 0"></path></svg><span>Ships with a 1–3 week lead time.</span></div>
+        <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4.5h4.5"></path></svg><span>30-day returns. A 25% restocking fee applies unless the item is defective, and shipping isn’t refunded. <a href="M-Returns.dc.html" style="font-weight: 700">How returns work</a></span></div>
+        <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14.5h2a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 6 20.5H5.5A1.5 1.5 0 0 1 4 19zM20 14.5h-2a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 20 19z"></path></svg><span>Questions before you buy? <a href="M-Engineer.dc.html" style="font-weight: 700">Talk to an engineer</a> or call (626) 800-4130.</span></div>
+      </div>
+    </div>
+  </section>
+  <section style="background: #f5f5f7">
+    <div style="max-width: 1280px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 56px; padding-bottom: 56px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 56px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; font-size: 24px">About this item</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #3f3f46">{{ aboutText }}</p>
+        <a href="https://www.1laser.com/products/piburn-v-for-onelaser" target="_blank" rel="noopener" style="font-size: 14px; font-weight: 700; color: #c9290b; text-decoration: none">Full details on 1laser.com ↗</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; font-size: 24px">Works with</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="M-Product-XRF.dc.html" style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #e6e6ea; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1d6b2a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>XRF Series</a></div><span style="font-size: 13px; color: #5d5d64">From the product listing. Machine not shown? <a href="M-Engineer.dc.html" style="font-weight: 600">Ask an engineer</a>.</span>
+      </div>
+    </div>
+  </section>
+  <section style="max-width: 1280px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 64px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><h2 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; font-size: 28px">Pairs well with</h2><a href="M-Acc-rotary.dc.html" style="font-size: 15px; font-weight: 700; text-decoration: none">All rotary →</a></div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+        <a href="M-Item-fb-compact.dc.html" style="text-decoration: none; color: #111111; border: 1px solid #ededf0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+          <span style="height: 200px; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h14a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5zM7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></span>
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 700">FiltraBox Compact X</span><span style="font-size: 13px; color: #5d5d64; line-height: 1.4">Industrial fume extraction for small workshops and studios.</span><span style="font-size: 15px; font-weight: 700; margin-top: 4px">$3,875</span></span>
+        </a>
+        <a href="M-Item-fb-x3.dc.html" style="text-decoration: none; color: #111111; border: 1px solid #ededf0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+          <span style="height: 200px; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h14a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5zM7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></span>
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 700">FiltraBox Expand X-3</span><span style="font-size: 13px; color: #5d5d64; line-height: 1.4">Industrial filtration designed for high-intensity workflows.</span><span style="font-size: 15px; font-weight: 700; margin-top: 4px">$9,250</span></span>
+        </a>
+        <a href="M-Item-focal-lens.dc.html" style="text-decoration: none; color: #111111; border: 1px solid #ededf0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+          <span style="height: 200px; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M9.6 9.8a3 3 0 0 1 2.4-1.2"></path></svg></span>
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 700">Focal lens (20 mm ZnSe)</span><span style="font-size: 13px; color: #5d5d64; line-height: 1.4">20mm ZnSe focal lenses in multiple focal lengths.</span><span style="font-size: 15px; font-weight: 700; margin-top: 4px">$49</span></span>
+        </a>
+    </div>
+  </section>
+
+  <div class="m-only buybar" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #ffffff; border-top: 1px solid #e6e6ea; padding: 12px 16px; gap: 12px; align-items: center; justify-content: space-between; box-shadow: 0 -8px 24px rgba(0,0,0,.08); font-family: Inter, system-ui, sans-serif"><span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 12px; color: #5d5d64; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">PiBurn V</span><span style="font-size: 18px; font-weight: 800">{{ priceText }}</span></span><button onClick="{{ openCart }}" style="flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #111111; color: #ffffff; border: 0; font-family: inherit; font-size: 15px; font-weight: 700; text-decoration: none; cursor: pointer">Add to cart</button></div>
+  <sc-if value="{{ cartOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 100">
+      <div onClick="{{ closeCart }}" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(17,17,17,.45)"></div>
+      <aside role="dialog" aria-label="Your cart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 440px; max-width: 100%; background: #ffffff; display: flex; flex-direction: column; box-shadow: -16px 0 40px rgba(0,0,0,.18); font-family: Inter, system-ui, sans-serif; color: #111111">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid #ededf0">
+          <span style="display: flex; gap: 10px; align-items: center; font-size: 16px; font-weight: 700"><span style="width: 26px; height: 26px; border-radius: 999px; background: #1d6b2a; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Added to your cart</span>
+          <button onClick="{{ closeCart }}" aria-label="Close cart" style="background: none; border: 0; padding: 8px; cursor: pointer; display: flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+        </div>
+        <div style="flex: 1; overflow: auto; padding: 20px 24px; display: flex; flex-direction: column; gap: 22px">
+          <div style="display: flex; gap: 14px; align-items: center">
+            <span style="width: 76px; height: 76px; flex: none; border-radius: 12px; background: #f5f5f7; display: flex; align-items: center; justify-content: center; overflow: hidden">
+              <sc-if value="{{ dr.hasImg }}" hint-placeholder-val="{{ true }}"><img src="{{ dr.img }}" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></sc-if>
+              <sc-if value="{{ dr.noImg }}" hint-placeholder-val="{{ false }}"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ dr.icon }}"></path></svg></sc-if>
+            </span>
+            <span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; font-weight: 700">{{ dr.name }}</span><span style="font-size: 13px; color: #5d5d64">{{ dr.sub }}</span></span>
+            <span style="font-size: 15px; font-weight: 700">{{ dr.price }}</span>
+          </div>
+          <sc-if value="{{ dr.hasAddons }}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5d5d64">Pairs well with it</span>
+              <sc-for list="{{ dr.addons }}" as="a" hint-placeholder-count="3">
+                <div style="display: flex; gap: 12px; align-items: center; border: 1px solid #ededf0; border-radius: 12px; padding: 10px 12px">
+                  <a href="{{ a.href }}" style="flex: 1; display: flex; flex-direction: column; gap: 2px; text-decoration: none"><span style="font-size: 14px; font-weight: 600">{{ a.name }}</span><span style="font-size: 13px; color: #5d5d64">{{ a.price }}</span></a>
+                  <button onClick="{{ a.toggle }}" aria-pressed="{{ a.pressed }}" style="{{ a.style }}">{{ a.label }}</button>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+        <div style="border-top: 1px solid #ededf0; padding: 18px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 800"><span>Subtotal</span><span>{{ dr.subtotal }}</span></div>
+          <span style="font-size: 13px; color: #5d5d64; line-height: 1.45">{{ dr.ship }}</span>
+          <span style="font-size: 13px; color: #5d5d64; line-height: 1.45">30-day returns. A 25% restocking fee applies unless the item is defective, and shipping isn’t refunded. <a href="M-Returns.dc.html" style="color: #5d5d64; font-weight: 600">How returns work</a></span>
+          <a href="M-ThankYou.dc.html" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; background: #111111; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700">Check out</a>
+          <div class="mkeep" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px">
+            <a href="M-ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #5a31f4; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700">Shop Pay</a>
+            <a href="M-ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #ffc439; color: #111111; text-decoration: none; font-size: 14px; font-weight: 700">PayPal</a>
+            <a href="M-ThankYou.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px; background: #111111; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700">Apple Pay</a>
+          </div>
+          <a href="M-Cart.dc.html" style="text-align: center; font-size: 14px; font-weight: 700; padding-top: 4px">View cart</a>
+        </div>
+      </aside>
+    </div>
+  </sc-if>
+  <footer class="ft" style="background: #111111; color: #b9b9c0">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 64px clamp(20px, 4vw, 40px) 32px; display: flex; flex-direction: column; gap: 44px">
+      <div style="display: grid; grid-template-columns: minmax(280px, 1.35fr) repeat(4, minmax(0, 1fr)); gap: 40px 32px">
+        <div class="m-span" style="display: flex; flex-direction: column; gap: 18px">
+          <img src="/_blob/3cabce80b1cf0ef3c1c976fc204c0a1e" alt="OneLaser" style="height: 22px; width: auto; align-self: flex-start">
+          <span style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM9.5 9.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"></path></svg><span>20472 Crescent Bay Dr, STE 104<br>Lake Forest, CA 92630</span></span>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <a href="tel:+16268004130" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span><span style="color: #ffffff; font-weight: 600">Phone:</span> 626-800-4130</span></a>
+            <a href="mailto:ts@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3.5-3.5 8-8-1.3-1.3a4 4 0 0 1-1.5-1.9zM14.7 6.3 9 12M3 21l6-6"></path></svg><span><span style="color: #ffffff; font-weight: 600">Tech Support:</span> ts@1laser.com</span></a>
+            <a href="mailto:cs@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5a7.5 7.5 0 0 1 15 0"></path></svg><span><span style="color: #ffffff; font-weight: 600">Customer Support:</span> cs@1laser.com</span></a>
+            <a href="mailto:sales@1laser.com" style="display: flex; gap: 10px; align-items: center; color: #b9b9c0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff8a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"></path></svg><span><span style="color: #ffffff; font-weight: 600">Sales Consultation:</span> sales@1laser.com</span></a>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px">
+            <a class="ft-soc" href="https://www.facebook.com/onelaser.official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">Facebook</a>
+            <a class="ft-soc" href="https://www.instagram.com/onelaser.official/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">Instagram</a>
+            <a class="ft-soc" href="https://www.youtube.com/@OneLaser.Official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">YouTube</a>
+            <a class="ft-soc" href="https://www.tiktok.com/@onelaser.official" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">TikTok</a>
+            <a class="ft-soc" href="https://x.com/OneLaserHQ" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #3a3a40; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600">X (Twitter)</a>
+          </div>
+        </div>
+        <nav aria-label="Community" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Community</span>
+          <a href="https://www.1laser.com/pages/onelaser-rewards" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Purchase Rewards</a>
+          <a href="https://af.uppromote.com/OneLaser/register" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Become Affiliate</a>
+          <a href="https://www.1laser.com/pages/laser-engraving-community" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Join Community</a>
+          <a href="M-Reviews.dc.html" style="color: #b9b9c0; text-decoration: none">Testimonials</a>
+        </nav>
+        <nav aria-label="Machines" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Machines</span>
+          <a href="M-Main.dc.html#machines" style="color: #b9b9c0; text-decoration: none">OneLaser Machines</a>
+          <a href="M-Product-XRF.dc.html" style="color: #b9b9c0; text-decoration: none">X Series</a>
+          <a href="M-Product-Cobra10.dc.html" style="color: #b9b9c0; text-decoration: none">Cobra Series</a>
+          <a href="M-Product-Hydra9.dc.html" style="color: #b9b9c0; text-decoration: none">Hydra Gen2 Series</a>
+          <a href="https://www.1laser.com/collections/previous-generation" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Hydra Series</a>
+          <a href="M-Product-VertiGo.dc.html" style="color: #b9b9c0; text-decoration: none">VertiGo</a>
+          <a href="M-Accessories.dc.html" style="color: #b9b9c0; text-decoration: none">Laser Accessories</a>
+        </nav>
+        <nav aria-label="Support" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Support</span>
+          <a href="M-About.dc.html" style="color: #b9b9c0; text-decoration: none">About Us</a>
+          <a href="M-Support.dc.html" style="color: #b9b9c0; text-decoration: none">Contact Us</a>
+          <a href="M-Financing.dc.html" style="color: #b9b9c0; text-decoration: none">Financing</a>
+          <a href="https://www.1laser.com/blogs/topic" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Blog Center</a>
+          <a href="M-FAQ.dc.html#payment" style="color: #b9b9c0; text-decoration: none">Payment Methods</a>
+          <a href="M-FAQ.dc.html" style="color: #b9b9c0; text-decoration: none">Common FAQ</a>
+          <a href="https://www.1laser.com/pages/laser-cutter-engraving-settings-for-different-materials" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Laser Engraving & Cutting Chart</a>
+        </nav>
+        <nav aria-label="Policy" style="display: flex; flex-direction: column; gap: 11px; font-size: 14px; line-height: 1.35">
+          <span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; color: #ffffff; margin-bottom: 4px">Policy</span>
+          <a href="M-Shipping.dc.html" style="color: #b9b9c0; text-decoration: none">Shipping Policy</a>
+          <a href="https://www.1laser.com/pages/privacy-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Privacy Policy</a>
+          <a href="M-Returns.dc.html" style="color: #b9b9c0; text-decoration: none">Refund Policy</a>
+          <a href="https://www.1laser.com/pages/terms-of-service" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Terms of Service</a>
+          <a href="M-Warranty.dc.html" style="color: #b9b9c0; text-decoration: none">Warranty Policy</a>
+          <a href="https://www.1laser.com/pages/pre-order-backorder-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Pre & Backorder Policy</a>
+          <a href="https://www.1laser.com/pages/onelaser-giveaway-general-terms-conditions" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Giveaway General Terms & Conditions</a>
+        </nav>
+      </div>
+      <div style="border-top: 1px solid #2c2c31; padding-top: 22px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px">
+        <span>© 2026 OneLaser. All rights reserved.</span>
+        <span style="display: flex; gap: 20px"><a href="https://www.1laser.com/policies/privacy-policy" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Privacy Policy</a><a href="https://www.1laser.com/policies/terms-of-service" target="_blank" rel="noopener" style="color: #b9b9c0; text-decoration: none">Terms of Service</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":3383}}'>
+
+function money(x) { var s = x.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); return '$' + (s.slice(-3) === '.00' ? s.slice(0, -3) : s); }
+function drawerVals(self, b) {
+  var added = self.state.added || {};
+  var total = b.price;
+  var adds = (b.addons || []).map(function (a) {
+    var on = !!added[a.id]; if (on) total += a.price;
+    return { name: a.name, price: money(a.price), href: a.href, pressed: on ? 'true' : 'false', label: on ? 'Added' : 'Add',
+      style: 'flex: none; min-width: 72px; min-height: 36px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer; ' + (on ? 'background: #1d6b2a; color: #ffffff; border: 0' : 'background: #ffffff; color: #111111; border: 1.5px solid #111111'),
+      toggle: function () { var n = Object.assign({}, self.state.added || {}); n[a.id] = !n[a.id]; self.setState({ added: n }); } };
+  });
+  return { hasImg: !!b.img, noImg: !b.img, img: b.img || '', icon: b.icon || '', name: b.name, sub: b.sub, price: money(b.price),
+    hasAddons: adds.length > 0, addons: adds, subtotal: money(total), ship: b.ship };
+}
+
+var D = {"groups": [], "price": 1049, "name": "PiBurn V", "img": "", "icon": "M6 5h12a2.5 4 0 0 1 0 8H6a2.5 4 0 0 1 0-8zM18 5a2.5 4 0 0 0 0 8M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", "about": "We're excited to bring the PiBurn V into our lineup for OneLaser owners who are ready to take their engraving to the next level. Building on the tried-and-true innovation of PiBurn's V4 model, the PiBurn V is a laser rotary attachment designed for seamless, precise, and creative engraving.", "addons": [{"id": "fb-compact", "name": "FiltraBox Compact X", "price": 3875, "href": "M-Item-fb-compact.dc.html"}, {"id": "fb-x3", "name": "FiltraBox Expand X-3", "price": 9250, "href": "M-Item-fb-x3.dc.html"}], "grouped": false};
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { g: 0, v: 0, qty: 1, cart: false, added: {} }; }
+  renderVals() {
+    var self = this, st = this.state;
+    var chip = function (on) { return 'min-height: 44px; padding: 0 16px; border-radius: 12px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: ' + (on ? '#ffffff; border: 2px solid #111111; color: #111111' : '#ffffff; border: 1px solid #d4d4da; color: #3f3f46'); };
+    var grp = D.groups.length ? D.groups[Math.min(st.g, D.groups.length - 1)] : null;
+    var vars = grp ? grp.variants : [];
+    var vi = Math.min(st.v, Math.max(vars.length - 1, 0));
+    var price = vars.length ? vars[vi].price : D.price;
+    var varName = vars.length ? (vars[vi].name || '') : '';
+    var subParts = []; if (D.grouped && grp) subParts.push(grp.name); if (varName) subParts.push(varName); if (st.qty > 1) subParts.push('Qty ' + st.qty);
+    return {
+      priceText: money(price),
+      lineTotal: money(price * st.qty),
+      qty: String(st.qty),
+      minus: function () { self.setState({ qty: Math.max(1, st.qty - 1) }); },
+      plus: function () { self.setState({ qty: st.qty + 1 }); },
+      groupName: grp ? grp.name : '',
+      groups: D.grouped ? D.groups.map(function (g, i) { return { key: String(i), label: g.name }; }) : [],
+      gKey: String(st.g), setGroup: function (e) { self.setState({ g: parseInt(e.target.value, 10) || 0, v: 0 }); },
+      vKey: String(vi), setVar: function (e) { self.setState({ v: parseInt(e.target.value, 10) || 0 }); },
+      varName: varName,
+      variants: vars.map(function (o, i) {
+        var same = vars.every(function (x) { return x.price === vars[0].price; });
+        return { key: String(i), label: o.name + (same ? '' : ' · ' + money(o.price)) };
+      }),
+      aboutText: (D.grouped && grp && grp.about) ? grp.about : D.about,
+      openCart: function () { self.setState({ cart: true }); },
+      closeCart: function () { self.setState({ cart: false }); },
+      cartOpen: st.cart,
+      dr: drawerVals(self, { name: D.name, sub: subParts.join(' · ') || 'Qty 1', price: price * st.qty, img: D.img, icon: D.icon, addons: D.addons, ship: 'Shipping is calculated by ZIP code in your cart. [Accessory shipping rates: team to confirm]' })
+    };
+  }
+}
+</script>
+</body>
+</html>

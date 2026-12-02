@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Talk to an engineer panel</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111}a:hover{color:#c9290b}
+button:disabled{opacity:.35;cursor:not-allowed}
+input,select,textarea{font-family:inherit}
+.m-only{display:none}@media (max-width: 760px){body{overflow-x:hidden}body *{max-width:100%;box-sizing:border-box}.d-only{display:none!important}.m-only{display:flex!important}nav[aria-label="Main"]{display:none!important}h1{font-size:clamp(30px,9vw,40px)!important;line-height:1.04!important}h2{font-size:clamp(19px,5.6vw,24px)!important}[style*="grid-template-columns"]:not([style*="repeat(auto-fit"]){grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns"][style*="repeat(4, minmax(0, 1fr))"],[style*="grid-template-columns: repeat(4, 1fr)"],.m2[style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mkeep[style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}.mcmp[style*="grid-template-columns"]{grid-template-columns:72px repeat(3,minmax(0,1fr))!important;gap:0 8px!important;font-size:12px}.mcmp *{font-size:12px!important}.m-span{grid-column:1/-1!important}[style*="grid-template-columns"]{gap:14px!important}[style*="display: flex"]{flex-wrap:wrap}[style*="display: flex"][style*="flex-direction: column"]{flex-wrap:nowrap}[style*="flex: 1 1 58%"],[style*="flex: 1 1 42%"]{flex-basis:100%!important}main[style*="padding: 40px 56px"],aside[style*="padding: 40px 56px"]{padding:24px 20px!important}aside[style*="position: sticky"],div[style*="position: sticky"]{position:static!important}table{display:block;overflow-x:auto}[style*="padding-top: 88px"],[style*="padding-top: 80px"],[style*="padding-top: 72px"],[style*="padding-top: 64px"],[style*="padding-top: 56px"]{padding-top:36px!important}[style*="padding-bottom: 96px"],[style*="padding-bottom: 80px"],[style*="padding-bottom: 72px"],[style*="padding-bottom: 64px"],[style*="padding-bottom: 56px"]{padding-bottom:36px!important}[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}[style*="padding: 56px"],[style*="padding: 40px;"]{padding:24px!important}[style*="font-size: 52px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:32px!important}.has-bar{padding-bottom:88px}}
+sc-if,sc-for{display:contents}@media (max-width: 760px){.k-promo{padding:8px 12px!important;gap:0!important;flex-wrap:nowrap!important;justify-content:center!important;font-size:12.5px!important;white-space:nowrap;overflow:hidden}.k-promo a{display:none!important}.k-promo span{overflow:hidden;text-overflow:ellipsis}.k-hdr{min-height:56px!important;flex-wrap:nowrap!important;gap:0!important;padding:0 6px 0 16px!important;justify-content:space-between!important}.k-hdr>a:first-child img{height:20px!important}.k-hdr>div:last-child{gap:0!important;flex-wrap:nowrap!important;margin-left:auto;align-items:center}.k-hdr>div:last-child>a{padding:11px!important}.k-crumb{flex-wrap:nowrap!important;white-space:nowrap;overflow-x:auto;padding:10px 16px 0!important;font-size:12px!important}.hero{min-height:0!important}.hero>div{padding:26px 20px 28px!important}.hero h1{font-size:30px!important;line-height:1.02!important}.hero p:nth-of-type(2){display:none}.hero>div>div{gap:12px!important}.hero a{flex:1 1 0;min-width:0;justify-content:center;padding:0 14px!important;min-height:48px!important;font-size:15px!important}.hero>div>div>div{margin-top:4px!important;flex-wrap:nowrap!important}.k-prom>div{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;padding:12px 8px!important}.k-prom>div>div{flex-direction:column!important;align-items:center!important;gap:6px!important;text-align:center}.k-prom>div>div>div:first-child{width:36px!important;height:36px!important}.k-prom svg{width:18px!important;height:18px!important}.k-prom>div>div>div:last-child{padding-top:0!important}.k-prom>div>div>div:last-child span:first-child{font-size:11px!important;line-height:1.2;font-weight:700!important}.k-prom>div>div>div:last-child span:nth-child(2){display:none}.k-mach{padding:22px 16px 12px!important}.k-mach>div:first-child{margin-bottom:12px!important;gap:6px!important;align-items:baseline!important}.k-mach>div:first-child p{display:none}.k-mach>div:first-child h2{font-size:22px!important}.k-mach>div:first-child>a{font-size:14px!important}.k-mach [style*="grid-template-columns"]{gap:10px!important}.k-mach article{flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch}.k-cimg{width:128px!important;height:auto!important;min-height:120px;flex:none;padding:8px!important}.k-cimg img{max-height:96px!important}.k-cimg span{top:6px!important;left:6px!important;font-size:10px!important;padding:3px 7px!important}.k-cbody{padding:12px 14px!important;gap:8px!important;min-width:0;justify-content:center}.k-cbody h3{font-size:18px!important}.k-who{font-size:13px!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.k-specs{display:none!important}.k-cprice{border-top:0!important;padding-top:0!important;margin-top:0!important}.k-cprice span:first-child{font-size:18px!important}.k-cta2{min-height:38px!important;padding:0 16px!important;font-size:14px!important;align-self:flex-start}[style*="flex: 1 1 520px"]{flex-basis:100%!important;min-height:200px!important}.k-buysec{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;gap:12px!important;padding:10px 16px 24px!important}.k-buysec{align-items:stretch!important}.k-isec{align-items:stretch!important}.k-gal,.k-buy{display:contents!important}.k-size{gap:6px!important}.k-size>span{font-size:14px!important}.k-size>div{flex-wrap:nowrap!important;overflow-x:auto;gap:6px!important}.k-size a{flex:none;white-space:nowrap;padding:0 14px!important;min-height:40px!important;font-size:14px!important}.k-gal>*{order:9}.k-buy>*{order:5}.k-buysec .k-title{order:1}.k-buysec .k-img{order:2}.k-buysec .k-size{order:3}.k-buysec .k-price{order:4}.k-buysec .k-cfg{order:5}.k-buysec .k-cta{order:6}.k-buysec .k-fin{order:7}.k-buysec .k-thumbs{order:8}.k-buysec .k-terms{order:9}.k-buysec .k-best{order:10}.k-title{gap:6px!important}.k-title h1{font-size:28px!important}.k-img{aspect-ratio:auto!important;height:200px!important;min-height:0!important;border-radius:16px!important}.k-img img{max-height:100%!important}.k-price{gap:2px!important}.k-price>div>span:first-child{font-size:30px!important}.k-price>span{font-size:13px!important}.k-cfg{gap:8px!important}.k-cfg legend{margin-bottom:6px!important}.k-cfg button{padding:10px 12px!important;gap:2px!important}.k-cfg button>span:nth-child(2){font-size:12.5px!important;line-height:1.35!important}.k-cta{gap:8px!important}.k-cta button{min-height:52px!important}.k-cta a{min-height:46px!important;font-size:15px!important}.k-fin{font-size:13px!important;flex-wrap:nowrap!important}.k-best span[style*="grid-template-columns"]{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px!important}.k-best div[style*="repeat(2"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}*{scrollbar-width:none}*::-webkit-scrollbar{display:none}.k-thumbs[style]{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}.k-thumbs>div{font-size:10px!important;padding:2px!important}.k-terms{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;gap:18px!important;padding:12px 0 0!important}.k-terms li{flex:none;align-items:center!important;gap:8px!important;white-space:nowrap}.k-terms li>span:first-child{width:28px!important;height:28px!important}.k-terms li svg{width:15px!important;height:15px!important}.k-terms li>span:last-child{padding-top:0!important}.k-terms li>span:last-child>span{display:none}.k-terms li a{font-size:13px!important}.k-best{margin-top:0!important;padding:16px!important;gap:12px!important}nav[aria-label="On this page"]>div{flex-wrap:nowrap!important;overflow-x:auto;gap:22px!important;white-space:nowrap;padding:0 16px!important}nav[aria-label="On this page"] a{padding:14px 0!important;font-size:13px!important}section[aria-label="At a glance"]{padding-bottom:36px!important}section[aria-label="At a glance"] [style*="auto-fit"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 12px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div{flex-direction:column;align-items:flex-start!important;gap:8px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div>div:first-child{width:44px!important;height:44px!important}section[aria-label="At a glance"] [style*="auto-fit"]>div span:first-child{font-size:16px!important}.k-isec{display:flex!important;flex-direction:column!important;gap:12px!important;padding:10px 16px 24px!important}.k-ibuy{display:contents!important}.k-ibuy>*{order:5}.k-isec .k-ititle{order:1}.k-isec .k-iimg{order:2}.k-isec .k-iprice{order:3}.k-isec .k-icta{order:6}.k-isec .k-iinfo{order:9}.k-ititle{gap:6px!important}.k-ititle h1{font-size:26px!important}.k-ititle p{font-size:14px!important;line-height:1.4!important}.k-iimg{aspect-ratio:auto!important;height:200px!important;border-radius:16px!important}.k-iimg img{max-height:100%!important;max-width:100%!important;object-fit:contain}.k-iprice span:first-child{font-size:26px!important}.k-icta{gap:8px!important;flex-wrap:nowrap!important}[style*="padding-top: 22px"]>.k-crumb{padding:0!important}.k-iinfo>div{flex-wrap:nowrap!important}.k-iinfo{padding:12px 14px!important;gap:8px!important;font-size:13px!important}a[href^="Item-"]>span:first-child[style*="height: 220px"]{height:130px!important}a[href^="Item-"]>span:first-child[style*="height: 200px"]{height:130px!important}a[href^="Item-"]>span:last-child{padding:10px 12px 12px!important}a[href^="Item-"]>span:last-child>span:nth-child(2){display:none}[style*="padding-top: 64px"],[style*="padding-top: 56px"]{padding-top:26px!important}[style*="padding-bottom: 80px"],[style*="padding-bottom: 64px"],[style*="padding-bottom: 56px"]{padding-bottom:26px!important}}
+</style>
+</helmet>
+<div style="width: 1440px; height: 960px; position: relative; overflow: hidden; font-family: Inter, system-ui, sans-serif; color: #111111; background: #ffffff">
+
+  <!-- The page behind: header + product area, dimmed -->
+  <div aria-hidden="true" style="position: absolute; inset: 0">
+    <div style="background: #111111; height: 40px"></div>
+    <div style="height: 72px; border-bottom: 1px solid #e6e6ea; display: flex; align-items: center; gap: 32px; padding: 0 80px">
+      <img src="/_blob/d23fee44bd17d5c7ce5f2bea09344bbd" alt="" style="height: 22px; width: auto">
+      <span style="font-size: 15px; font-weight: 600">Machines</span><span style="font-size: 15px; font-weight: 600">Accessories</span><span style="font-size: 15px; font-weight: 600">Materials</span><span style="font-size: 15px; font-weight: 600">Support</span>
+      <span style="margin-left: auto; background: #111111; color: #ffffff; border-radius: 999px; padding: 11px 18px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em">HELP ME CHOOSE</span>
+      <span style="background: #D92D0C; color: #ffffff; border-radius: 999px; padding: 11px 18px; font-size: 14px; font-weight: 700; box-shadow: 0 0 0 4px #ffffff, 0 0 0 6px #D92D0C">Talk to an engineer</span>
+    </div>
+    <div style="display: flex; gap: 48px; padding: 40px 80px">
+      <div style="flex: 1; height: 560px; border-radius: 16px; background: #f5f5f7; display: flex; align-items: center; justify-content: center"><img src="/_blob/0b2a76c9d5cdb1442b31e2bd54d82503" alt="" style="max-width: 80%; max-height: 80%; object-fit: contain"></div>
+      <div style="width: 440px; display: flex; flex-direction: column; gap: 16px">
+        <span style="font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: 44px; text-transform: uppercase">Hydra 9 Gen2</span>
+        <span style="font-size: 40px; font-weight: 700">$9,999</span>
+        <span style="height: 80px; border-radius: 12px; border: 2px solid #111111"></span>
+        <span style="height: 80px; border-radius: 12px; border: 1px solid #d4d4da"></span>
+        <span style="height: 56px; border-radius: 999px; background: #111111"></span>
+      </div>
+    </div>
+  </div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(17, 17, 17, 0.55)"></div>
+
+  <!-- The panel -->
+  <aside role="dialog" aria-modal="true" aria-labelledby="tte-title" style="position: absolute; top: 0; right: 0; bottom: 0; width: 520px; background: #ffffff; display: flex; flex-direction: column; box-shadow: -12px 0 40px rgba(0,0,0,.18)">
+
+    <div style="padding: 24px 28px 20px; border-bottom: 1px solid #e6e6ea; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ back }}" aria-label="Back" style="background: none; border: 0; padding: 8px; margin-left: -8px; cursor: pointer; display: flex; min-width: 44px; min-height: 44px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 7-7-7 7-7"></path></svg></button>
+        </sc-if>
+        <h2 id="tte-title" style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: 26px; text-transform: uppercase; flex: 1">Talk to an engineer</h2>
+        <a href="Main.dc.html" aria-label="Close" style="background: #f5f5f7; border: 0; border-radius: 999px; width: 44px; height: 44px; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px">
+        <span style="display: flex">
+          <img src="/_blob/f55bdb4e3335882d97a0434e5f6b96c0" alt="" style="width: 36px; height: 36px; border-radius: 999px; border: 2px solid #ffffff; object-fit: cover">
+          <img src="/_blob/ef8477cc1d1e1b4268089333797b5098" alt="" style="width: 36px; height: 36px; border-radius: 999px; border: 2px solid #ffffff; object-fit: cover; margin-left: -10px">
+          <img src="/_blob/a041c58f74067063c042c7b9334a95d8" alt="" style="width: 36px; height: 36px; border-radius: 999px; border: 2px solid #ffffff; object-fit: cover; margin-left: -10px">
+        </span>
+        <span style="font-size: 14px; color: #5d5d64; line-height: 1.4">U.S.-based laser engineers and support, Lake Forest, California</span>
+      </div>
+    </div>
+
+    <div style="flex: 1; overflow-y: auto; padding: 24px 28px 32px; display: flex; flex-direction: column; gap: 20px">
+
+      <!-- Step 1: what is it about -->
+      <sc-if value="{{ isReason }}" hint-placeholder-val="{{ true }}">
+        <p style="margin: 0; font-size: 18px; font-weight: 700">What can we help with?</p>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <sc-for list="{{ reasons }}" as="r" hint-placeholder-count="4">
+            <button onClick="{{ r.pick }}" style="display: flex; align-items: center; gap: 14px; text-align: left; font-family: inherit; color: #111111; background: #ffffff; border: 1px solid #e6e6ea; border-radius: 14px; padding: 14px 16px; cursor: pointer; min-height: 76px">
+              <span style="width: 48px; height: 48px; flex: none; border-radius: 999px; background: #f5f5f7; display: flex; align-items: center; justify-content: center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E7310E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ r.icon }}"></path></svg>
+              </span>
+              <span style="flex: 1; display: flex; flex-direction: column; gap: 3px">
+                <span style="font-size: 16px; font-weight: 700">{{ r.title }}</span>
+                <span style="font-size: 13px; color: #5d5d64">{{ r.sub }}</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5d5d64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+            </button>
+          </sc-for>
+        </div>
+        <a href="tel:+16268004130" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #D92D0C; color: #ffffff; text-decoration: none; border-radius: 999px; min-height: 52px; font-size: 16px; font-weight: 700">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.4v2.8a1.9 1.9 0 0 1-2.1 1.9 18.8 18.8 0 0 1-8.2-2.9 18.5 18.5 0 0 1-5.7-5.7A18.8 18.8 0 0 1 2.1 4.2 1.9 1.9 0 0 1 4 2.1h2.8a1.9 1.9 0 0 1 1.9 1.6c.1.9.3 1.8.6 2.6a1.9 1.9 0 0 1-.4 2L7.7 9.5a15.2 15.2 0 0 0 5.7 5.7l1.2-1.2a1.9 1.9 0 0 1 2-.4c.8.3 1.7.5 2.6.6a1.9 1.9 0 0 1 1.8 2.2z"></path></svg>
+          Or call now: (626) 800-4130
+        </a>
+        <span style="font-size: 13px; color: #5d5d64; text-align: center">[Phone hours: team to confirm]</span>
+      </sc-if>
+
+      <!-- Step 2: the right options for that reason -->
+      <sc-if value="{{ isOptions }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #c9290b">{{ opt.kicker }}</span>
+          <p style="margin: 0; font-size: 20px; font-weight: 700; line-height: 1.3">{{ opt.title }}</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5d5d64">{{ opt.text }}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <sc-for list="{{ opt.actions }}" as="x" hint-placeholder-count="3">
+            <sc-if value="{{ x.isButton }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ x.go }}" style="{{ x.style }}">
+                <span style="display: flex; flex-direction: column; gap: 2px; text-align: left">
+                  <span style="font-size: 16px; font-weight: 700">{{ x.label }}</span>
+                  <span style="{{ x.subStyle }}">{{ x.sub }}</span>
+                </span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+              </button>
+            </sc-if>
+            <sc-if value="{{ x.isLink }}" hint-placeholder-val="{{ true }}">
+              <a href="{{ x.href }}" style="{{ x.style }}">
+                <span style="display: flex; flex-direction: column; gap: 2px; text-align: left">
+                  <span style="font-size: 16px; font-weight: 700">{{ x.label }}</span>
+                  <span style="{{ x.subStyle }}">{{ x.sub }}</span>
+                </span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+              </a>
+            </sc-if>
+          </sc-for>
+        </div>
+        <sc-if value="{{ opt.showReady }}" hint-placeholder-val="{{ false }}">
+          <div style="background: #f5f5f7; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+            <span style="font-size: 14px; font-weight: 700">Have these ready to save time</span>
+            <span style="font-size: 14px; color: #3f3f46; line-height: 1.6">Model and serial number · order number · photos or a short video of the problem · the software, material and settings you used</span>
+          </div>
+        </sc-if>
+      </sc-if>
+
+      <!-- Step 3: book a free call -->
+      <sc-if value="{{ isBook }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <p style="margin: 0; font-size: 20px; font-weight: 700">Book a free 30-minute call</p>
+          <p style="margin: 0; font-size: 14px; color: #5d5d64; line-height: 1.5">A laser engineer calls you at the time you pick. No obligation to buy.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+            <span style="font-size: 15px; font-weight: 700">1. Pick a day</span>
+            <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #5d5d64">Times in
+              <select onChange="{{ setZone }}" value="{{ zone }}" style="border: 1px solid #d4d4da; border-radius: 8px; padding: 6px 8px; font-size: 13px; background: #ffffff; color: #111111; min-height: 36px">
+                <option value="PT">Pacific</option>
+                <option value="MT">Mountain</option>
+                <option value="CT">Central</option>
+                <option value="ET">Eastern</option>
+              </select>
+            </label>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+            <sc-for list="{{ days }}" as="d" hint-placeholder-count="6">
+              <button onClick="{{ d.pick }}" disabled="{{ d.closed }}" style="{{ d.style }}">
+                <span style="font-size: 12px; font-weight: 600; color: #5d5d64">{{ d.dow }}</span>
+                <span style="font-size: 16px; font-weight: 700">{{ d.date }}</span>
+                <span style="font-size: 11px; color: #5d5d64">{{ d.note }}</span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 15px; font-weight: 700">2. Pick a time</span>
+          <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+            <sc-for list="{{ slots }}" as="s" hint-placeholder-count="10">
+              <button onClick="{{ s.pick }}" style="{{ s.style }}">{{ s.label }}</button>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <span style="font-size: 15px; font-weight: 700">3. Your details</span>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+            <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">First name *
+              <input value="{{ f.first }}" onChange="{{ setFirst }}" autocomplete="given-name" style="border: 1px solid #d4d4da; border-radius: 10px; padding: 0 12px; min-height: 46px; font-size: 15px; font-weight: 400">
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Last name *
+              <input value="{{ f.last }}" onChange="{{ setLast }}" autocomplete="family-name" style="border: 1px solid #d4d4da; border-radius: 10px; padding: 0 12px; min-height: 46px; font-size: 15px; font-weight: 400">
+            </label>
+          </div>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Email *
+            <input type="email" value="{{ f.email }}" onChange="{{ setEmail }}" autocomplete="email" style="border: 1px solid #d4d4da; border-radius: 10px; padding: 0 12px; min-height: 46px; font-size: 15px; font-weight: 400">
+          </label>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Phone we should call *
+            <input type="tel" value="{{ f.phone }}" onChange="{{ setPhone }}" autocomplete="tel" style="border: 1px solid #d4d4da; border-radius: 10px; padding: 0 12px; min-height: 46px; font-size: 15px; font-weight: 400">
+          </label>
+          <fieldset class="k-cfg" style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+            <legend style="font-size: 13px; font-weight: 600; padding: 0; margin-bottom: 8px">Interested in (optional)</legend>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <sc-for list="{{ machines }}" as="m" hint-placeholder-count="5">
+                <button onClick="{{ m.pick }}" aria-pressed="{{ m.pressed }}" style="{{ m.style }}">{{ m.label }}</button>
+              </sc-for>
+            </div>
+          </fieldset>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">What do you want to make? (optional)
+            <textarea rows="3" placeholder="Materials, sizes, how many a week…" style="border: 1px solid #d4d4da; border-radius: 10px; padding: 10px 12px; font-size: 15px; font-weight: 400; resize: vertical"></textarea>
+          </label>
+        </div>
+      </sc-if>
+
+      <!-- Step 4: booked -->
+      <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 24px 8px">
+          <span style="width: 72px; height: 72px; border-radius: 999px; background: #e5f4e4; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1d6b2a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9.5 16.5 4 11"></path></svg></span>
+          <p style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 900; font-size: 28px; text-transform: uppercase">You are booked</p>
+          <p style="margin: 0; font-size: 18px; font-weight: 700">{{ booked.when }}</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5d5d64">A OneLaser engineer will call {{ booked.phone }}. A confirmation is on its way to {{ booked.email }}.</p>
+        </div>
+        <div style="background: #f5f5f7; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+          <span style="font-size: 14px; font-weight: 700">To get the most from the call</span>
+          <span style="font-size: 14px; color: #3f3f46; line-height: 1.6">Have a sample project in mind, the size of your largest piece, and where the machine will go.</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <a href="{{ calHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; border: 1.5px solid #111111; text-decoration: none; border-radius: 999px; min-height: 50px; font-size: 15px; font-weight: 700">Add to Google Calendar ↗</a>
+          <a href="Finder.dc.html" style="display: flex; align-items: center; justify-content: center; text-decoration: none; min-height: 44px; font-size: 15px; font-weight: 600; color: #5d5d64">Meanwhile, try Help me choose</a>
+        </div>
+      </sc-if>
+    </div>
+
+    <!-- Sticky footer button while booking -->
+    <sc-if value="{{ isBook }}" hint-placeholder-val="{{ false }}">
+      <div style="padding: 16px 28px 20px; border-top: 1px solid #e6e6ea; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 13px; color: #5d5d64; text-align: center">{{ pickedLine }}</span>
+        <button onClick="{{ book }}" disabled="{{ cantBook }}" style="background: #111111; color: #ffffff; border: 0; border-radius: 999px; font-family: inherit; font-size: 16px; font-weight: 700; min-height: 54px; cursor: pointer">Book my call</button>
+      </div>
+    </sc-if>
+  </aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"start":{"editor":"enum","options":["reasons","booking","booked"],"default":"reasons"},"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    var start = props.start || 'reasons';
+    var f = { first: '', last: '', email: '', phone: '' };
+    if (start === 'booking') this.state = { step: 'book', reason: 'choose', day: 0, slot: 3, zone: 'PT', f: f, interest: [] };
+    else if (start === 'booked') this.state = { step: 'done', reason: 'choose', day: 0, slot: 3, zone: 'PT', f: { first: 'Jordan', last: 'Lee', email: 'jordan@example.com', phone: '(555) 010-2398' }, interest: ['Hydra Gen2'] };
+    else this.state = { step: 'reason', reason: null, day: null, slot: null, zone: 'PT', f: f, interest: [] };
+  }
+  renderVals() {
+    var self = this; var st = this.state;
+    var I = {
+      target: 'M3 12a9 9 0 1 1 18 0 9 9 0 0 1-18 0zM7 12a5 5 0 1 1 10 0 5 5 0 0 1-10 0zM10.8 12a1.2 1.2 0 1 1 2.4 0 1.2 1.2 0 0 1-2.4 0z',
+      rocket: 'M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2a2.1 2.1 0 0 0 0-3 2.1 2.1 0 0 0-3 0zM12 15l-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2zM9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5',
+      wrench: 'M14.7 6.3a4 4 0 0 0 5 5L21 12.6a6 6 0 0 1-7.8 2.7L6.5 22 2 17.5l6.7-6.7A6 6 0 0 1 11.4 3l1.3 1.3a4 4 0 0 0 2 2z',
+      box: 'M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8'
+    };
+    var go = function (patch) { return function () { self.setState(patch); }; };
+    var big = function (kind) {
+      var base = 'display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; box-sizing: border-box; font-family: inherit; text-decoration: none; cursor: pointer; border-radius: 14px; padding: 14px 18px; min-height: 64px; ';
+      if (kind === 'primary') return base + 'background: #111111; color: #ffffff; border: 0';
+      if (kind === 'red') return base + 'background: #D92D0C; color: #ffffff; border: 0';
+      return base + 'background: #ffffff; color: #111111; border: 1px solid #d4d4da';
+    };
+    var subS = function (kind) { return 'font-size: 13px; ' + (kind === 'primary' || kind === 'red' ? 'color: #e6e6ea' : 'color: #5d5d64'); };
+    var act = function (kind, label, sub, href, fn) {
+      return { isButton: !!fn, isLink: !fn, label: label, sub: sub, href: href || '#top', go: fn, style: big(kind), subStyle: subS(kind) };
+    };
+    var call = act('red', 'Call now: (626) 800-4130', '[Phone hours: team to confirm]', 'tel:+16268004130');
+    var OPT = {
+      choose: { kicker: 'Choosing a machine', title: 'Talk it through with a laser engineer', text: 'Tell us what you make, how much, and where the machine will go. We will suggest the right machine and setup, and answer every question before you buy.',
+        actions: [act('primary', 'Book a free 30-minute call', 'Pick a time that suits you', null, go({ step: 'book' })), call, act('outline', 'Email sales@1laser.com', 'For quotes and business orders', 'mailto:sales@1laser.com'), act('outline', 'Not ready to talk? Try Help me choose', '6 quick questions, one suggestion', 'Finder.dc.html')] },
+      setup: { kicker: 'Setting up', title: 'Get set up with an engineer on live video', text: 'One hour, step by step: assembly, software setup and your first job.',
+        actions: [act('primary', 'Book a 1-hour setup session', '$79.99 · live video with an engineer', 'Item-training.dc.html'), call, act('outline', 'Setup guides', 'Knowledge base, by model ↗', 'https://zohodesk.1laser.com/portal/en/home')] },
+      fix: { kicker: 'Troubleshooting', title: 'Let’s get it working again', text: 'For a problem with the machine or software, a ticket with photos or a video gets a technician on it fastest.', showReady: true,
+        actions: [act('primary', 'Open a support ticket', 'Attach photos or a video ↗', 'https://zohodesk.1laser.com/portal/en/newticket'), call, act('outline', 'Email ts@1laser.com', 'Technical support', 'mailto:ts@1laser.com')] },
+      order: { kicker: 'Orders and delivery', title: 'Questions about an order?', text: 'Order status, freight delivery, returns and billing go to customer support.',
+        actions: [act('primary', 'Email cs@1laser.com', 'Include your order number', 'mailto:cs@1laser.com'), call, act('outline', 'Shipping and return policies', 'Read the full policies', 'Support.dc.html')] }
+    };
+    // Next business days from Tue Nov 24, 2026. Thanksgiving is shown closed: team to confirm holiday hours.
+    var DAYS = [['Wed', 'Nov 25', ''], ['Thu', 'Nov 26', 'Thanksgiving', true], ['Fri', 'Nov 27', ''], ['Mon', 'Nov 30', ''], ['Tue', 'Dec 1', ''], ['Wed', 'Dec 2', '']];
+    var SLOTS = [600, 630, 660, 690, 840, 870, 900, 930, 960, 990]; // minutes after midnight, Pacific
+    var SHIFT = { PT: 0, MT: 60, CT: 120, ET: 180 };
+    var fmt = function (mins) { var h = Math.floor(mins / 60), m = mins % 60, ap = h >= 12 ? 'PM' : 'AM', h12 = h % 12 || 12; return h12 + ':' + (m < 10 ? '0' + m : m) + ' ' + ap; };
+    var z = st.zone;
+    var f = st.f;
+    var setF = function (k) { return function (e) { var n = Object.assign({}, self.state.f); n[k] = e.target.value; self.setState({ f: n }); }; };
+    var chip = function (on) { return 'font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 999px; min-height: 40px; padding: 0 14px; color: #111111; ' + (on ? 'background: #111111; color: #ffffff; border: 1px solid #111111' : 'background: #ffffff; border: 1px solid #d4d4da'); };
+    var whenText = st.day != null && st.slot != null ? DAYS[st.day][0] + ', ' + DAYS[st.day][1] + ' at ' + fmt(SLOTS[st.slot] + SHIFT[z]) + ' ' + z : '';
+    var emailOk = /.+@.+\..+/.test(f.email); var phoneOk = f.phone.replace(/\D/g, '').length >= 7;
+    var ready = st.day != null && st.slot != null && f.first.trim() && f.last.trim() && emailOk && phoneOk;
+    return {
+      calHref: 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('OneLaser call with an engineer') + '&details=' + encodeURIComponent(whenText ? 'Booked for ' + whenText + '. We will call the number you gave us.' : ''),
+      isReason: st.step === 'reason', isOptions: st.step === 'options', isBook: st.step === 'book', isDone: st.step === 'done',
+      canBack: st.step === 'options' || st.step === 'book',
+      back: function () { self.setState({ step: st.step === 'book' ? 'options' : 'reason' }); },
+      reasons: [
+        { icon: I.target, title: 'Help choosing a machine', sub: 'Free 30-minute call, no obligation', pick: go({ step: 'options', reason: 'choose' }) },
+        { icon: I.rocket, title: 'Setting up my machine', sub: 'Live video help from an engineer', pick: go({ step: 'options', reason: 'setup' }) },
+        { icon: I.wrench, title: 'Something is not working', sub: 'Troubleshooting with tech support', pick: go({ step: 'options', reason: 'fix' }) },
+        { icon: I.box, title: 'An order or delivery', sub: 'Status, freight, returns, billing', pick: go({ step: 'options', reason: 'order' }) }
+      ],
+      opt: OPT[st.reason || 'choose'],
+      zone: z,
+      setZone: function (e) { self.setState({ zone: e.target.value }); },
+      days: DAYS.map(function (d, i) {
+        var on = st.day === i;
+        return { dow: d[0], date: d[1], note: d[3] ? 'Closed' : (d[2] || ' '), closed: !!d[3], pick: go({ day: i }),
+          style: 'display: flex; flex-direction: column; align-items: center; gap: 2px; font-family: inherit; color: #111111; cursor: pointer; border-radius: 12px; padding: 10px 6px; min-height: 64px; ' + (on ? 'background: #111111; color: #ffffff; border: 1px solid #111111' : 'background: #ffffff; border: 1px solid #d4d4da') };
+      }),
+      slots: SLOTS.map(function (m, i) {
+        var on = st.slot === i;
+        return { label: fmt(m + SHIFT[z]), pick: go({ slot: i }), style: 'font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 10px; min-height: 44px; color: #111111; ' + (on ? 'background: #111111; color: #ffffff; border: 1px solid #111111' : 'background: #ffffff; border: 1px solid #d4d4da') };
+      }),
+      f: f, setFirst: setF('first'), setLast: setF('last'), setEmail: setF('email'), setPhone: setF('phone'),
+      machines: ['XRF', 'Cobra', 'Hydra Gen2', 'VertiGo', 'Not sure yet'].map(function (m) {
+        var on = st.interest.indexOf(m) >= 0;
+        return { label: m, pressed: on ? 'true' : 'false', style: chip(on), pick: function () { var l = st.interest.slice(); var i = l.indexOf(m); if (i >= 0) l.splice(i, 1); else l.push(m); self.setState({ interest: l }); } };
+      }),
+      pickedLine: whenText ? 'Your call: ' + whenText : 'Pick a day and time, then add your details',
+      cantBook: !ready,
+      book: function () { self.setState({ step: 'done' }); },
+      booked: { when: whenText, phone: f.phone || 'you', email: f.email || 'your email' }
+    };
+  }
+}
+</script>
+</body>
+</html>
